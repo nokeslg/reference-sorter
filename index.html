@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference sorter</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f3f3f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sorter">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f3f0;--card:#ffffff;--ink:#141414;--mute:#6b6b66;--line:#d9d9d3;--yes:#1f7a3f;--no:#c23a22;--maybe:#8a6a00;--chip:#e8e8e3;--chipOn:#141414;--chipOnInk:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121212;--card:#1d1d1d;--ink:#f0f0ec;--mute:#9a9a94;--line:#333;--yes:#4cc37a;--no:#ff7a5c;--maybe:#e2bd45;--chip:#2a2a2a;--chipOn:#f0f0ec;--chipOnInk:#121212}}
+[data-theme=dark]{--bg:#121212;--card:#1d1d1d;--ink:#f0f0ec;--mute:#9a9a94;--line:#333;--yes:#4cc37a;--no:#ff7a5c;--maybe:#e2bd45;--chip:#2a2a2a;--chipOn:#f0f0ec;--chipOnInk:#121212}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button{font:inherit;color:inherit}
+a{color:inherit}
+.app{max-width:560px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;padding:calc(12px + env(safe-area-inset-top)) 14px calc(12px + env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;gap:10px;min-height:44px}
+header h1{font-size:18px;margin:0;font-weight:750;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.count{color:var(--mute);font-variant-numeric:tabular-nums}
+.ghost{background:none;border:1px solid var(--line);border-radius:10px;min-height:44px;min-width:44px;padding:0 12px;cursor:pointer}
+.ghost:disabled{opacity:.35;cursor:default}
+.bar{height:3px;background:var(--line);border-radius:2px;margin:6px 0 10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);width:0;transition:width .2s}
+.stage{flex:1;min-height:0;position:relative;touch-action:none}
+.card{position:absolute;inset:0;background:var(--card);border-radius:16px;border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden;user-select:none;-webkit-user-select:none;cursor:grab;will-change:transform}
+.card .img{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:12px}
+.card img{max-width:100%;max-height:100%;object-fit:contain;pointer-events:none;border-radius:4px}
+.meta{padding:10px 14px 12px;border-top:1px solid var(--line)}
+.meta b{display:block;font-size:17px}
+.meta .by{color:var(--mute);font-size:14px}
+.meta .note{font-size:14px;margin-top:4px}
+.meta a{font-size:14px;color:var(--mute);text-decoration:underline;text-underline-offset:2px;display:inline-block;padding:6px 0 0}
+.stamp{position:absolute;top:18px;padding:4px 12px;border:3px solid;border-radius:8px;font-weight:800;font-size:22px;opacity:0;pointer-events:none;background:var(--card)}
+.stamp.yes{left:18px;color:var(--yes);transform:rotate(-8deg)}
+.stamp.no{right:18px;color:var(--no);transform:rotate(8deg)}
+.stamp.maybe{left:50%;transform:translateX(-50%);color:var(--maybe)}
+.why{min-height:44px;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.why span{color:var(--mute);font-size:14px;margin-right:2px}
+.chip{border:0;background:var(--chip);border-radius:999px;padding:0 12px;min-height:36px;cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--chipOn);color:var(--chipOnInk)}
+.actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:6px}
+.act{min-height:58px;border-radius:14px;border:2px solid var(--line);background:var(--card);cursor:pointer;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px}
+.act svg{width:22px;height:22px}
+.act.no{color:var(--no)} .act.yes{color:var(--yes)} .act.maybe{color:var(--maybe)}
+.act:active{transform:scale(.97)}
+.keys{color:var(--mute);font-size:12px;text-align:center;margin-top:8px}
+.home h2,.done h2{font-size:24px;margin:8px 0 4px}
+.home p,.done p{color:var(--mute);margin:0 0 14px}
+.deck{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px;cursor:pointer;min-height:44px}
+.deck b{display:block;font-size:17px}
+.deck small{color:var(--mute)}
+.done ul{padding-left:18px;margin:6px 0 14px}
+.done li{margin:2px 0}
+.tot{display:flex;gap:16px;margin:10px 0 14px;font-variant-numeric:tabular-nums}
+.tot div{font-size:14px;color:var(--mute)} .tot b{display:block;font-size:26px;color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.primary{background:var(--ink);color:var(--bg);border:0;border-radius:12px;min-height:48px;padding:0 18px;font-weight:700;cursor:pointer}
+.status{font-size:14px;color:var(--mute);min-height:20px;margin-top:8px}
+[hidden]{display:none!important}
+.scroll{overflow:auto;flex:1;min-height:0}
+</style>
+</head>
+<body>
+<div class="app">
+  <section id="home" class="home scroll">
+    <header><h1>Reference sorter</h1></header>
+    <h2>Pick a deck</h2>
+    <p>Each deck is real work by real artists for one project. Swipe right for yes, left for no, up for maybe. Your picks teach Claude what you like.</p>
+    <div id="decks"></div>
+    <div class="row" id="allRow" hidden><button class="ghost" id="shareAll">Send all my picks to Claude</button></div>
+    <p class="status" id="homeStatus"></p>
+  </section>
+
+  <section id="sort" hidden style="display:flex;flex-direction:column;flex:1;min-height:0">
+    <header>
+      <button class="ghost" id="back" aria-label="All decks">&#8592;</button>
+      <h1 id="deckTitle"></h1>
+      <span class="count" id="count"></span>
+      <button class="ghost" id="undo" aria-label="Undo last pick" disabled>Undo</button>
+    </header>
+    <div class="bar"><i id="barFill"></i></div>
+    <div class="stage" id="stage"></div>
+    <div class="why" id="why" aria-live="polite"></div>
+    <div class="actions">
+      <button class="act no" id="bNo" aria-label="No"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>No</button>
+      <button class="act maybe" id="bMaybe" aria-label="Maybe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 12h14"/></svg>Maybe</button>
+      <button class="act yes" id="bYes" aria-label="Yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Yes</button>
+    </div>
+    <div class="keys">Keys: &#8592; no, &#8593; maybe, &#8594; yes, Z undo</div>
+  </section>
+
+  <section id="done" class="done scroll" hidden>
+    <header><button class="ghost" id="back2" aria-label="All decks">&#8592;</button><h1 id="doneTitle"></h1></header>
+    <h2>Deck sorted</h2>
+    <div class="tot"><div><b id="nYes">0</b>yes</div><div><b id="nMaybe">0</b>maybe</div><div><b id="nNo">0</b>no</div></div>
+    <p id="saveNote"></p>
+    <div id="yesList"></div>
+    <div class="row">
+      <button class="primary" id="send">Send my picks to Claude</button>
+      <button class="ghost" id="copy">Copy</button>
+      <button class="ghost" id="again">Sort again</button>
+    </div>
+    <p class="status" id="doneStatus"></p>
+    <p>Send opens your share sheet, so pick Claude, or paste them into your chat with Claude. Picks for the <span id="deckName2"></span> deck stay on this phone until you send them.</p>
+  </section>
+</div>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const VERDICT_LABEL = { yes: "Yes", no: "No", maybe: "Maybe" };
+  let decks = [], deck = null, picks = {}, order = [], pos = 0, history = [], lastYes = null;
+
+  const esc = s => String(s ?? "");
+  const lsKey = slug => "refsorter:" + slug;
+  const loadLocal = slug => { try { return JSON.parse(localStorage.getItem(lsKey(slug)) || "{}"); } catch { return {}; } };
+  const saveLocal = () => { try { localStorage.setItem(lsKey(deck.slug), JSON.stringify(picks)); } catch {} };
+
+  const savePick = () => {};
+  // ---------- home ----------
+  async function home() {
+    show("home");
+    try {
+      decks = await (await fetch("decks/index.json", { cache: "no-store" })).json();
+    } catch { $("homeStatus").textContent = "Couldn't load the deck list."; return; }
+    const box = $("decks"); box.textContent = "";
+    for (const d of decks) {
+      const local = loadLocal(d.slug);
+      const b = document.createElement("button"); b.className = "deck";
+      const t = document.createElement("b"); t.textContent = d.title;
+      const s = document.createElement("small"); s.textContent = (d.blurb || "") + (Object.keys(local).length ? " \u00b7 " + Object.keys(local).length + " sorted on this device" : "");
+      b.append(t, s); b.onclick = () => { location.hash = "deck=" + d.slug; };
+      box.append(b);
+    }
+    $("allRow").hidden = !decks.some(d => Object.keys(loadLocal(d.slug)).length);
+  }
+
+  // ---------- sorting ----------
+  async function openDeck(slug) {
+    const meta = decks.find(d => d.slug === slug) || { slug, title: slug };
+    let data;
+    try { data = await (await fetch("decks/" + slug + "/deck.json", { cache: "no-store" })).json(); }
+    catch { show("home"); $("homeStatus").textContent = "Couldn't load that deck."; return; }
+    deck = { ...meta, ...data, slug };
+    picks = loadLocal(slug);
+    order = deck.cards.map(c => c.id);
+    pos = order.findIndex(id => !picks[id]); if (pos < 0) pos = order.length;
+    history = []; lastYes = null;
+    $("deckTitle").textContent = deck.title; $("doneTitle").textContent = deck.title; $("deckName2").textContent = deck.title.toLowerCase();
+    render();
+  }
+  const cardById = id => deck.cards.find(c => c.id === id);
+  const imgSrc = c => /^https:\/\//.test(c.image) ? c.image : "decks/" + deck.slug + "/" + c.image;
+  function render() {
+    if (pos >= order.length) return finish();
+    show("sort");
+    const c = cardById(order[pos]);
+    $("count").textContent = (pos + 1) + " / " + order.length;
+    $("barFill").style.width = (100 * pos / order.length) + "%";
+    $("undo").disabled = !history.length;
+    const stage = $("stage"); stage.textContent = "";
+    const el = document.createElement("article"); el.className = "card";
+    const imgWrap = document.createElement("div"); imgWrap.className = "img";
+    const img = document.createElement("img"); img.alt = c.title + " by " + c.artist; img.src = imgSrc(c); img.draggable = false;
+    imgWrap.append(img);
+    const m = document.createElement("div"); m.className = "meta";
+    const t = document.createElement("b"); t.textContent = c.title;
+    const by = document.createElement("div"); by.className = "by"; by.textContent = [c.artist, c.year].filter(Boolean).join(" \u00b7 ");
+    m.append(t, by);
+    if (c.notes) { const n = document.createElement("div"); n.className = "note"; n.textContent = c.notes; m.append(n); }
+    if (/^https:\/\//.test(c.source || "")) { const a = document.createElement("a"); a.href = c.source; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Where it's from"; a.addEventListener("pointerdown", e => e.stopPropagation()); m.append(a); }
+    for (const v of ["yes", "no", "maybe"]) { const s = document.createElement("div"); s.className = "stamp " + v; s.textContent = VERDICT_LABEL[v]; s.dataset.v = v; el.append(s); }
+    el.append(imgWrap, m);
+    stage.append(el);
+    drag(el);
+    renderWhy();
+    // preload next
+    const nx = order[pos + 1]; if (nx) { const p = new Image(); p.src = imgSrc(cardById(nx)); }
+  }
+  function renderWhy() {
+    const box = $("why"); box.textContent = "";
+    if (!lastYes || !picks[lastYes]) return;
+    const lab = document.createElement("span"); lab.textContent = "What did you like in the last one?";
+    box.append(lab);
+    for (const tag of deck.tags || []) {
+      const b = document.createElement("button"); b.className = "chip"; b.textContent = tag;
+      b.setAttribute("aria-pressed", String(picks[lastYes].tags.includes(tag)));
+      b.onclick = () => {
+        const p = picks[lastYes]; const i = p.tags.indexOf(tag);
+        i < 0 ? p.tags.push(tag) : p.tags.splice(i, 1);
+        b.setAttribute("aria-pressed", String(i < 0)); saveLocal(); savePick(lastYes);
+      };
+      box.append(b);
+    }
+  }
+  function decide(v) {
+    if (pos >= order.length) return;
+    const id = order[pos];
+    picks[id] = { verdict: v, tags: [], at: Date.now() };
+    history.push({ id, prevLastYes: lastYes });
+    lastYes = v === "yes" ? id : null;
+    saveLocal(); savePick(id);
+    pos++;
+    const el = document.querySelector(".card");
+    if (el) {
+      const dx = v === "yes" ? 1 : v === "no" ? -1 : 0;
+      el.style.transition = "transform .22s ease, opacity .22s";
+      el.style.transform = `translate(${dx * 120}%, ${v === "maybe" ? -110 : 0}%) rotate(${dx * 14}deg)`;
+      el.style.opacity = "0";
+      setTimeout(render, 180);
+    } else render();
+  }
+  function undo() {
+    const h = history.pop(); if (!h) return;
+    delete picks[h.id]; lastYes = h.prevLastYes; saveLocal(); savePick(h.id);
+    pos = order.indexOf(h.id); render();
+  }
+  function drag(el) {
+    let sx = 0, sy = 0, dx = 0, dy = 0, on = false;
+    const stamps = el.querySelectorAll(".stamp");
+    el.addEventListener("pointerdown", e => { on = true; sx = e.clientX; sy = e.clientY; dx = dy = 0; el.setPointerCapture(e.pointerId); el.style.transition = "none"; });
+    el.addEventListener("pointermove", e => {
+      if (!on) return; dx = e.clientX - sx; dy = e.clientY - sy;
+      el.style.transform = `translate(${dx}px, ${Math.min(dy, 0)}px) rotate(${dx / 18}deg)`;
+      const v = guess(dx, dy);
+      stamps.forEach(s => s.style.opacity = s.dataset.v === v ? Math.min(1, Math.max(Math.abs(dx), -dy) / 110) : 0);
+    });
+    const end = () => {
+      if (!on) return; on = false;
+      const v = guess(dx, dy);
+      if (v && (Math.abs(dx) > 90 || dy < -90)) decide(v);
+      else { el.style.transition = "transform .18s"; el.style.transform = ""; stamps.forEach(s => s.style.opacity = 0); }
+    };
+    el.addEventListener("pointerup", end); el.addEventListener("pointercancel", end);
+  }
+  const guess = (dx, dy) => (-dy > Math.abs(dx) && dy < -30) ? "maybe" : dx > 30 ? "yes" : dx < -30 ? "no" : null;
+
+  // ---------- finish ----------
+  function finish() {
+    show("done");
+    const by = v => deck.cards.filter(c => picks[c.id]?.verdict === v);
+    $("nYes").textContent = by("yes").length; $("nMaybe").textContent = by("maybe").length; $("nNo").textContent = by("no").length;
+    $("saveNote").textContent = "Your picks are saved on this phone. Send them to Claude so they count toward your taste guide.";
+    const box = $("yesList"); box.textContent = "";
+    const yes = by("yes");
+    if (yes.length) {
+      const h = document.createElement("p"); h.textContent = "Your yeses"; const ul = document.createElement("ul");
+      yes.forEach(c => { const li = document.createElement("li"); const tg = picks[c.id].tags; li.textContent = c.title + " (" + c.artist + ")" + (tg.length ? " \u00b7 " + tg.join(", ") : ""); ul.append(li); });
+      box.append(h, ul);
+    }
+    $("doneStatus").textContent = "";
+  }
+  function deckText(d, pk) {
+    const lines = ["Reference sorter picks: " + d.title + " (" + d.slug + ")"];
+    for (const v of ["yes", "maybe", "no"]) for (const c of d.cards) {
+      const p = pk[c.id]; if (p && p.verdict === v) lines.push(v + " | " + c.id + " | " + c.title + " | " + c.artist + (p.tags && p.tags.length ? " | why: " + p.tags.join(", ") : ""));
+    }
+    return lines.join("\n");
+  }
+  const resultsText = () => deckText(deck, picks);
+  async function sendText(text, statusEl) {
+    statusEl.textContent = "";
+    if (navigator.share) {
+      try { await navigator.share({ title: "Reference sorter picks", text }); statusEl.textContent = "Sent."; return; }
+      catch (e) { if (e && e.name === "AbortError") return; }
+    }
+    try { await navigator.clipboard.writeText(text); statusEl.textContent = "Copied. Paste it to Claude."; }
+    catch { statusEl.textContent = "Couldn't share or copy here."; }
+  }
+  $("copy").onclick = () => {
+    navigator.clipboard.writeText(resultsText()).then(() => $("doneStatus").textContent = "Copied. Paste it to Claude.", () => $("doneStatus").textContent = "Couldn't copy here.");
+  };
+  $("send").onclick = () => sendText(resultsText(), $("doneStatus"));
+  $("shareAll").onclick = async () => {
+    const parts = [];
+    for (const d of decks) {
+      const pk = loadLocal(d.slug); if (!Object.keys(pk).length) continue;
+      try { const data = await (await fetch("decks/" + d.slug + "/deck.json")).json(); parts.push(deckText({ ...d, ...data, slug: d.slug }, pk)); } catch {}
+    }
+    sendText(parts.join("\n\n"), $("homeStatus"));
+  };
+  $("again").onclick = () => {
+    for (const id of Object.keys(picks)) { delete picks[id]; savePick(id); }
+    saveLocal(); pos = 0; history = []; lastYes = null; render();
+  };
+  // ---------- wiring ----------
+  function show(which) { for (const s of ["home", "sort", "done"]) $(s).hidden = s !== which; }
+  $("bYes").onclick = () => decide("yes"); $("bNo").onclick = () => decide("no"); $("bMaybe").onclick = () => decide("maybe");
+  $("undo").onclick = undo;
+  $("back").onclick = $("back2").onclick = () => { location.hash = ""; };
+  document.addEventListener("keydown", e => {
+    if ($("sort").hidden || e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key;
+    if (k === "ArrowRight") decide("yes"); else if (k === "ArrowLeft") decide("no");
+    else if (k === "ArrowUp" || k === "ArrowDown") decide("maybe"); else if (k === "z" || k === "Z") undo(); else return;
+    e.preventDefault();
+  });
+  async function route() {
+    const m = location.hash.match(/deck=([a-z0-9-]+)/);
+    if (!decks.length) await home();
+    if (m) openDeck(m[1]); else home();
+  }
+  window.addEventListener("hashchange", route);
+  route();
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+})();
+</script>
+</body>
+</html>

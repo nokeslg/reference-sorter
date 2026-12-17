@@ -1,0 +1,387 @@
+{
+ "slug": "wedding-signs",
+ "title": "Wedding welcome signs",
+ "question": "Would you want a sign we sell to feel like this?",
+ "tags": [
+  "color",
+  "type",
+  "layout",
+  "texture",
+  "mood",
+  "illustration"
+ ],
+ "created": "2026-12-17",
+ "notes": "Real designer welcome signs from Minted, The Knot and Papier, plus two generic template looks as contrasts (mn-luxury, ph-daphne). For the printable wedding sign templates.",
+ "cards": [
+  {
+   "id": "mn-written-with-love",
+   "image": "img/mn-written-with-love.jpg",
+   "title": "Written With Love",
+   "artist": "Stacey Meacham",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Full-bleed flash photo with a hand-script overlay",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PQ5-WLS/"
+  },
+  {
+   "id": "mn-classic-wedding",
+   "image": "img/mn-classic-wedding.jpg",
+   "title": "Classic Wedding",
+   "artist": "Eric Clegg",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Burgundy copperplate script inside a thin double border",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PQK-WLS/"
+  },
+  {
+   "id": "mn-botanical-garden",
+   "image": "img/mn-botanical-garden.jpg",
+   "title": "Botanical Garden",
+   "artist": "Sherley Ferreira",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Plum, big calligraphy, line-drawn wildflowers",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PQ8-WLS/"
+  },
+  {
+   "id": "mn-swan-lake",
+   "image": "img/mn-swan-lake.jpg",
+   "title": "Swan Lake",
+   "artist": "Maja Cunningham",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Oversized script names running off the edge, oxblood",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PSW-WLS/"
+  },
+  {
+   "id": "mn-aligned",
+   "image": "img/mn-aligned.jpg",
+   "title": "Aligned",
+   "artist": "Ellen Schlegelmilch",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Cream with a rust frame, small caps in the corners, serif plus script",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PS2-WLS/"
+  },
+  {
+   "id": "mn-party-begins",
+   "image": "img/mn-party-begins.jpg",
+   "title": "Party Begins",
+   "artist": "Pixel and Hank",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Pink and mint cabana stripes, red script",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PSB-WLS/"
+  },
+  {
+   "id": "mn-phoebe",
+   "image": "img/mn-phoebe.jpg",
+   "title": "Phoebe",
+   "artist": "Kristie Kern",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Pink and green checker border around a black and white photo",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PQN-WLS/"
+  },
+  {
+   "id": "mn-italiano",
+   "image": "img/mn-italiano.jpg",
+   "title": "Italiano",
+   "artist": "Morgan Kendall",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Tomato red with cream script",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PSL-WLS/"
+  },
+  {
+   "id": "mn-whimsy-champagne",
+   "image": "img/mn-whimsy-champagne.jpg",
+   "title": "Whimsy Champagne",
+   "artist": "Zove Ahhh",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Hand-drawn outline letters and a champagne tower",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PQT-WLS/"
+  },
+  {
+   "id": "mn-modern-romance",
+   "image": "img/mn-modern-romance.jpg",
+   "title": "Modern Romance",
+   "artist": "Emily Sabol Goss",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Coral, oval frame with arched caps",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PUT-WLS/"
+  },
+  {
+   "id": "mn-uptown",
+   "image": "img/mn-uptown.jpg",
+   "title": "Uptown",
+   "artist": "Jelena Vuletic",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Black and white editorial photo, condensed serif",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PRH-WLS/"
+  },
+  {
+   "id": "mn-floral-lace",
+   "image": "img/mn-floral-lace.jpg",
+   "title": "Floral Lace II",
+   "artist": "Sophie Owens Design",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Sage lace border, classic serif",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PQ2-WLS/"
+  },
+  {
+   "id": "mn-so-picture-perfect",
+   "image": "img/mn-so-picture-perfect.jpg",
+   "title": "So Picture Perfect",
+   "artist": "Laura Hamm",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Photo under a blush header block, tall serif caps",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PR8-WLS/"
+  },
+  {
+   "id": "mn-classic-script",
+   "image": "img/mn-classic-script.jpg",
+   "title": "Classic Script",
+   "artist": "Kelly Watkins",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Landscape, beige, copperplate script, black border",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PSZ-WLS/"
+  },
+  {
+   "id": "mn-established",
+   "image": "img/mn-established.jpg",
+   "title": "Established",
+   "artist": "Baumbirdy",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Sage, very sparse script with an Est. line",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PTB-WLS/"
+  },
+  {
+   "id": "mn-garden-estate",
+   "image": "img/mn-garden-estate.jpg",
+   "title": "Garden Estate",
+   "artist": "Susan Zinader",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "White, light blue high-contrast serif, tiny rose crest",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PPV-WLS/"
+  },
+  {
+   "id": "mn-luxury",
+   "image": "img/mn-luxury.jpg",
+   "title": "Luxury",
+   "artist": "Huefete",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Gold monoline welcome script, the common Etsy look",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PRM-WLS/"
+  },
+  {
+   "id": "mn-black-tie",
+   "image": "img/mn-black-tie.jpg",
+   "title": "Black Tie",
+   "artist": "Emily Sabol Goss",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Black, double border, spaced caps plus script",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PQE-WLS/"
+  },
+  {
+   "id": "mn-pop",
+   "image": "img/mn-pop.jpg",
+   "title": "Pop",
+   "artist": "Kristie Kern",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Mint stripes, wavy-edged photo, green frame",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PS5-WLS/"
+  },
+  {
+   "id": "mn-vintage-simplicity",
+   "image": "img/mn-vintage-simplicity.jpg",
+   "title": "Vintage Simplicity",
+   "artist": "Emily Sabol Goss",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Sage with a white-bordered black and white photo",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PRB-WLS/"
+  },
+  {
+   "id": "mn-ribbon",
+   "image": "img/mn-ribbon.jpg",
+   "title": "Ribbon",
+   "artist": "Corinne Malesic",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Cream, slanted brush-script names, unplugged ceremony note",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PQU-WLS/"
+  },
+  {
+   "id": "mn-arch",
+   "image": "img/mn-arch.jpg",
+   "title": "Arch",
+   "artist": "Laura Hamm",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Taupe with an arched photo window",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PR2-WLS/"
+  },
+  {
+   "id": "mn-cherry-on-top",
+   "image": "img/mn-cherry-on-top.jpg",
+   "title": "Cherry on Top",
+   "artist": "Jamie Alexander",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Hand-drawn cherry cake in red line",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PQG-WLS/"
+  },
+  {
+   "id": "mn-modern-twenty",
+   "image": "img/mn-modern-twenty.jpg",
+   "title": "Modern Twenty",
+   "artist": "Eric Clegg",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "White, small centered photo, lots of space",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PRK-WLS/"
+  },
+  {
+   "id": "mn-everett",
+   "image": "img/mn-everett.jpg",
+   "title": "Everett",
+   "artist": "Pixel and Hank",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Blush, tall condensed serif names, vertical rule",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PRQ-WLS/"
+  },
+  {
+   "id": "mn-eros",
+   "image": "img/mn-eros.jpg",
+   "title": "Eros",
+   "artist": "Jennifer Lew",
+   "year": "",
+   "kind": "Minted wedding sign",
+   "notes": "Hand-drawn red heart with an arrow and initials",
+   "source": "https://www.minted.com/product/wedding-signs/MIN-PPQ-WLS/"
+  },
+  {
+   "id": "knot-modern-writing",
+   "image": "img/knot-modern-writing.jpg",
+   "title": "Modern Writing",
+   "artist": "Kate Broadus",
+   "year": "",
+   "kind": "The Knot welcome sign",
+   "notes": "Polaroid-style photo with marker caps, shown on an easel",
+   "source": "https://media-api.xogrp.com/images/fetch/https://tkww-paper-designs.s3.amazonaws.com/master/f8b6fe6b538b428692daab3d7e704ca9.jpg/transform~rs_1200.1200-fit"
+  },
+  {
+   "id": "knot-wavy-border",
+   "image": "img/knot-wavy-border.jpg",
+   "title": "Hand-Drawn Wavy Border",
+   "artist": "Sammie Smith",
+   "year": "",
+   "kind": "The Knot welcome sign",
+   "notes": "Wavy border with timeline icons, shown on an easel",
+   "source": "https://media-api.xogrp.com/images/fetch/https://tkww-paper-designs.s3.amazonaws.com/master/24ae5ede80eb48348eba8f6882283fb6.jpg/transform~rs_1200.1200-fit"
+  },
+  {
+   "id": "knot-night-before",
+   "image": "img/knot-night-before.jpg",
+   "title": "The Night Before Pinstripe Calligraphy",
+   "artist": "Kate Broadus",
+   "year": "",
+   "kind": "The Knot welcome sign",
+   "notes": "Pinstripe background with calligraphy, shown on an easel",
+   "source": "https://media-api.xogrp.com/images/fetch/https://tkww-paper-designs.s3.amazonaws.com/master/ffd1fb1b2a994bce865d7ca6067e97f3.jpg/transform~rs_1200.1200-fit"
+  },
+  {
+   "id": "knot-joyful-union",
+   "image": "img/knot-joyful-union.jpg",
+   "title": "Joyful Union",
+   "artist": "Heidi Vanwinkle-Symmes",
+   "year": "",
+   "kind": "The Knot welcome sign",
+   "notes": "Heavy serif, thin frame, day schedule, shown on an easel",
+   "source": "https://media-api.xogrp.com/images/fetch/https://tkww-paper-designs.s3.amazonaws.com/master/b50e1f897da344f8aa245d2fd4dfdcf5.jpg/transform~rs_1200.1200-fit"
+  },
+  {
+   "id": "pp-elderflower",
+   "image": "img/pp-elderflower.jpg",
+   "title": "Elderflower",
+   "artist": "Amy Powney",
+   "year": "",
+   "kind": "Papier welcome sign",
+   "notes": "Blue painted botanicals with the order of events",
+   "source": "https://www.papier.com/us/templated_image/114/0/1782377455/49447.jpg"
+  },
+  {
+   "id": "pp-handwritten",
+   "image": "img/pp-handwritten.jpg",
+   "title": "Handwritten",
+   "artist": "Papier",
+   "year": "",
+   "kind": "Papier welcome sign",
+   "notes": "Red with cream handwriting",
+   "source": "https://www.papier.com/us/templated_image/114/0/1782377454/59408.jpg"
+  },
+  {
+   "id": "pp-italian-summer",
+   "image": "img/pp-italian-summer.jpg",
+   "title": "Italian Summer",
+   "artist": "Papier",
+   "year": "",
+   "kind": "Papier welcome sign",
+   "notes": "Green vine border with pink blossoms",
+   "source": "https://www.papier.com/us/templated_image/114/0/1793803921/54942.jpg"
+  },
+  {
+   "id": "pp-geometric-modern",
+   "image": "img/pp-geometric-modern.jpg",
+   "title": "Geometric Modern",
+   "artist": "Papier",
+   "year": "",
+   "kind": "Papier welcome sign",
+   "notes": "Pink with an arch outline and deco sans",
+   "source": "https://www.papier.com/us/templated_image/114/0/1782377453/46145.jpg"
+  },
+  {
+   "id": "pp-checkerboard",
+   "image": "img/pp-checkerboard.jpg",
+   "title": "Checkerboard",
+   "artist": "Papier",
+   "year": "",
+   "kind": "Papier welcome sign",
+   "notes": "Warped sage checker border",
+   "source": "https://www.papier.com/us/templated_image/114/0/1782377460/42314.jpg"
+  },
+  {
+   "id": "pp-sicilian-lemons",
+   "image": "img/pp-sicilian-lemons.jpg",
+   "title": "Sicilian Lemons",
+   "artist": "Papier",
+   "year": "",
+   "kind": "Papier welcome sign",
+   "notes": "Lemon branches with blue serif",
+   "source": "https://www.papier.com/us/templated_image/114/0/1782377458/42317.jpg"
+  },
+  {
+   "id": "ph-daphne",
+   "image": "img/ph-daphne.jpg",
+   "title": "DAPHNE Minimalist Welcome Sign",
+   "artist": "Papyrustylus",
+   "year": "",
+   "kind": "Payhip template",
+   "notes": "Generic template-market mockup, here as a contrast",
+   "source": "https://payhip.com/cdn-cgi/image/format=auto,width=1500/https://pe56d.s3.amazonaws.com/o_1g21ukpsokek1pc6ovaevm6sim.png"
+  }
+ ]
+}

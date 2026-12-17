@@ -1,0 +1,185 @@
+{
+ "slug": "lake-depth-maps",
+ "title": "Lake depth maps",
+ "question": "Would you want your lake posters to feel like this?",
+ "tags": [
+  "color",
+  "type",
+  "texture",
+  "layout",
+  "depth-style",
+  "mood"
+ ],
+ "cards": [
+  {
+   "id": "eon-tahoe-1896",
+   "image": "img/eon-tahoe-1896.jpg",
+   "title": "Lake Tahoe vintage relief",
+   "artist": "East of Nowhere (after a c.1896 survey)",
+   "year": "c.1896",
+   "kind": "reprint",
+   "notes": "vintage shaded relief. Old survey relief, cream paper, brown hills, lake left plain. Sells as a $159-$579 giclée.",
+   "source": "https://eastofnowhere.co/products/lake-tahoe-vintage-relief-map"
+  },
+  {
+   "id": "eon-skaneateles-minimal",
+   "image": "img/eon-skaneateles-minimal.jpg",
+   "title": "Skaneateles Lake, minimal contours",
+   "artist": "East of Nowhere",
+   "year": "2025-26",
+   "kind": "modern print",
+   "notes": "layered contours. Pale paper-layer depth steps, lots of white space, no labels on the art.",
+   "source": "https://eastofnowhere.co/products/skaneateles-lake-bathymetric-map-minimalist-style-contours"
+  },
+  {
+   "id": "eon-skaneateles-satellite",
+   "image": "img/eon-skaneateles-satellite.jpg",
+   "title": "Skaneateles Lake, satellite",
+   "artist": "East of Nowhere",
+   "year": "2025-26",
+   "kind": "modern print",
+   "notes": "satellite + depth. Satellite land, depth-shaded water, big condensed vertical title.",
+   "source": "https://eastofnowhere.co/products/skaneateles-lake-bathymetric-map-satellite-style"
+  },
+  {
+   "id": "tidehours-tahoe-profiles",
+   "image": "img/tidehours-tahoe-profiles.jpg",
+   "title": "Lake Tahoe stacked profiles",
+   "artist": "TideHours (Etsy)",
+   "year": "2025-26",
+   "kind": "modern print",
+   "notes": "stacked line profiles. Depth drawn as stacked lines, navy with one copper accent. $10 digital, about 30 sales a month.",
+   "source": "https://www.etsy.com/listing/4618909654"
+  },
+  {
+   "id": "45north-parry-sound",
+   "image": "img/45north-parry-sound.jpg",
+   "title": "Parry Sound bathymetric map",
+   "artist": "45NorthMapCo (Etsy)",
+   "year": "2025-26",
+   "kind": "modern print",
+   "notes": "shaded depth tints. Soft blue depth shading with a small label box. Shop has about 1.3k sales near $43.",
+   "source": "https://www.etsy.com/listing/4500411644"
+  },
+  {
+   "id": "owens-watercolor",
+   "image": "img/owens-watercolor.jpg",
+   "title": "Hand-painted lake",
+   "artist": "Amanda Owens (Etsy)",
+   "year": "2025-26",
+   "kind": "original painting",
+   "notes": "watercolor. Hand-painted lake shape, no contours. Sells $75-$250, about 1.8k sales.",
+   "source": "https://www.etsy.com/listing/846466117"
+  },
+  {
+   "id": "thirtyaxis-erie",
+   "image": "img/thirtyaxis-erie.jpg",
+   "title": "Lake Erie, laser-cut wood",
+   "artist": "thirtyAXIS (Etsy)",
+   "year": "2025-26",
+   "kind": "wood",
+   "notes": "engraved wood. Dark water panel set into engraved land, rustic frame. About $119.",
+   "source": "https://www.etsy.com/listing/577860293"
+  },
+  {
+   "id": "wakeandtrail-winni-by-boat",
+   "image": "img/wakeandtrail-winni-by-boat.jpg",
+   "title": "Lake Winnipesaukee by boat",
+   "artist": "WakeAndTrail (Etsy)",
+   "year": "2025-26",
+   "kind": "modern print",
+   "notes": "local-knowledge legend. Numbered spots, a 'BY BOAT' legend and stat row. Few shops do this.",
+   "source": "https://www.etsy.com/listing/4610160348"
+  },
+  {
+   "id": "layeredlakes-superior-svg",
+   "image": "img/layeredlakes-superior-svg.jpg",
+   "title": "Lake Superior laser file",
+   "artist": "LayeredLakes (Etsy)",
+   "year": "2025-26",
+   "kind": "laser file",
+   "notes": "bright blue layers. The common bright-blue layered look. Here as a contrast card.",
+   "source": "https://www.etsy.com/listing/4625197555"
+  },
+  {
+   "id": "ku-clinton-parker-laird-cover",
+   "image": "img/ku-clinton-parker-laird-cover.jpg",
+   "title": "Clinton Lake fishing map cover",
+   "artist": "Parker-Laird, 1980s (KU Libraries)",
+   "year": "1980s",
+   "kind": "vintage map",
+   "notes": "fishing map. Local Kansas fishing map cover: blue paper, red type, a drawn bass.",
+   "source": "https://exhibits.lib.ku.edu/items/show/9131"
+  },
+  {
+   "id": "st-clair-fishing-chart-1955",
+   "image": "img/st-clair-fishing-chart-1955.jpg",
+   "title": "Lake St. Clair fishing chart",
+   "artist": "1955 (The Vintage Map Shop)",
+   "year": "1955",
+   "kind": "vintage map",
+   "notes": "pictorial fishing chart. Yellow land, pale water, a border of fish species and little drawings.",
+   "source": "https://thevintagemapshop.com/products/81072"
+  },
+  {
+   "id": "shasta-weekend-outdoor-1973",
+   "image": "img/shasta-weekend-outdoor-1973.jpg",
+   "title": "Shasta Lake map",
+   "artist": "Weekend Outdoor, 1973 (Geographicus)",
+   "year": "1973",
+   "kind": "vintage map",
+   "notes": "recreation map. Flat yellow land, cyan water, red labels. Loud and useful.",
+   "source": "https://geographicus.com/P/AntiqueMap/ShastaLake-weekendoutdoor-1973"
+  },
+  {
+   "id": "mapcuts-wilson-ks",
+   "image": "img/mapcuts-wilson-ks.jpg",
+   "title": "Wilson Lake, Kansas",
+   "artist": "MapCuts (Etsy)",
+   "year": "2025-26",
+   "kind": "wood",
+   "notes": "layered wood. A Kansas reservoir in layered wood. 18x24 is $375; 1.3k reviews on this item.",
+   "source": "https://www.etsy.com/listing/1282597347"
+  },
+  {
+   "id": "littlemiu-winni-mockup",
+   "image": "img/littlemiu-winni-mockup.jpg",
+   "title": "Personalized any-lake print",
+   "artist": "littleMIUmade (Etsy)",
+   "year": "2025-26",
+   "kind": "modern print",
+   "notes": "teal gradient layers. Teal layers, script title, pampas-grass mockup. Here as a contrast card.",
+   "source": "https://www.etsy.com/listing/4507205794"
+  },
+  {
+   "id": "canoe-sunset-contrast",
+   "image": "img/canoe-sunset-contrast.jpg",
+   "title": "Retro canoe sunset print",
+   "artist": "Etsy listing",
+   "year": "2025-26",
+   "kind": "modern print",
+   "notes": "scenic illustration. Generic canoe-at-sunset lake scene. Here as a contrast card.",
+   "source": "https://www.etsy.com/listing/4362390911"
+  },
+  {
+   "id": "murray-pullar-loch-chon-1900",
+   "image": "img/murray-pullar-loch-chon-1900.jpg",
+   "title": "Loch Chon",
+   "artist": "Bathymetrical Survey of the Scottish Lochs, c.1900",
+   "year": "c.1900",
+   "kind": "survey plate",
+   "notes": "tinted contours. Tan land contours, blue-green depth tints, Victorian type, depth key on the side.",
+   "source": "https://commons.wikimedia.org/wiki/File:Bathymetrical_survey_of_the_lochs_of_Scotland,_vol.III,_plate_VIII_(Loch_Chon).jpg"
+  },
+  {
+   "id": "murray-pullar-loch-langavat-1910",
+   "image": "img/murray-pullar-loch-langavat-1910.jpg",
+   "title": "Loch Langavat",
+   "artist": "Bathymetrical Survey of the Scottish Lochs, 1910",
+   "year": "1910",
+   "kind": "survey plate",
+   "notes": "tinted contours. Long fold-out plate: thin rivers, pale sea-green depth bands, dotted sounding lines.",
+   "source": "https://commons.wikimedia.org/wiki/File:Bathymetrical_survey_of_the_lochs_of_Scotland_Murray_1910_Volume_6_Plate_85_(Loch_Langavat)_bathymetricalsur61910murr_0117.jpg"
+  }
+ ]
+}

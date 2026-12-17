@@ -1,0 +1,357 @@
+{
+ "slug": "golf-posters",
+ "title": "Golf posters",
+ "question": "Would you want your golf posters to feel like this?",
+ "tags": [
+  "color",
+  "type",
+  "texture",
+  "layout",
+  "subject",
+  "illustration"
+ ],
+ "created": "2026-12-16",
+ "notes": "First deck. Mix of working illustrators, commercial golf print shops, 1920s-50s railway posters and cut-paper work. Railway images carry the seller's watermark.",
+ "cards": [
+  {
+   "id": "wybranski-old-course",
+   "image": "img/wybranski-old-course.jpg",
+   "title": "Sundays on the Old Course",
+   "artist": "Lee Wybranski",
+   "year": "2026",
+   "kind": "travel poster",
+   "notes": "Hand-drawn travel-poster style, St Andrews Swilcan Bridge",
+   "source": "https://leewybranski.com/"
+  },
+  {
+   "id": "wybranski-pebble-2027",
+   "image": "img/wybranski-pebble-2027.jpg",
+   "title": "2027 U.S. Open, Pebble Beach",
+   "artist": "Lee Wybranski",
+   "year": "2026",
+   "kind": "championship poster",
+   "notes": "Official championship poster, painted",
+   "source": "https://leewybranski.com/"
+  },
+  {
+   "id": "wybranski-muirfield-village",
+   "image": "img/wybranski-muirfield-village.jpg",
+   "title": "Muirfield Village",
+   "artist": "Lee Wybranski",
+   "year": "2020",
+   "kind": "watercolor",
+   "notes": "Watercolor clubhouse view",
+   "source": "https://leewybranski.com/"
+  },
+  {
+   "id": "wybranski-walker-cup",
+   "image": "img/wybranski-walker-cup.jpg",
+   "title": "2026 Walker Cup, Lahinch",
+   "artist": "Lee Wybranski",
+   "year": "2026",
+   "kind": "championship poster",
+   "notes": "Inked linework with color, goats in the dunes",
+   "source": "https://leewybranski.com/"
+  },
+  {
+   "id": "wybranski-solheim-cup",
+   "image": "img/wybranski-solheim-cup.jpg",
+   "title": "20th Solheim Cup, Bernardus",
+   "artist": "Lee Wybranski",
+   "year": "2026",
+   "kind": "championship poster",
+   "notes": "Busy crowd scene, flat color",
+   "source": "https://leewybranski.com/"
+  },
+  {
+   "id": "wybranski-western-am",
+   "image": "img/wybranski-western-am.jpg",
+   "title": "124th Western Amateur, Beverly CC",
+   "artist": "Lee Wybranski",
+   "year": "2026",
+   "kind": "championship poster",
+   "notes": "Aerial ink-and-color course view",
+   "source": "https://leewybranski.com/"
+  },
+  {
+   "id": "gcp-augusta",
+   "image": "img/gcp-augusta.jpg",
+   "title": "Augusta National",
+   "artist": "Golf Course Prints",
+   "year": "",
+   "kind": "vector",
+   "notes": "Smooth vector, soft gradients, script type",
+   "source": "https://golfcourseprint.com/products/augusta-national-georgia-signature-designs"
+  },
+  {
+   "id": "gcp-bandon-dunes",
+   "image": "img/gcp-bandon-dunes.jpg",
+   "title": "Bandon Dunes",
+   "artist": "Golf Course Prints",
+   "year": "",
+   "kind": "vector",
+   "notes": "Smooth vector sunset, script type",
+   "source": "https://golfcourseprint.com/products/bandon-dunes-oregon-signature-designs"
+  },
+  {
+   "id": "gcp-paynes-valley",
+   "image": "img/gcp-paynes-valley.jpg",
+   "title": "Payne's Valley",
+   "artist": "Golf Course Prints",
+   "year": "",
+   "kind": "vector",
+   "notes": "Smooth vector, signature tee marker",
+   "source": "https://golfcourseprint.com/products/paynes-valley-golf-course-missouri-signature-designs"
+  },
+  {
+   "id": "gcp-bethpage",
+   "image": "img/gcp-bethpage.jpg",
+   "title": "Bethpage Black",
+   "artist": "Golf Course Prints",
+   "year": "",
+   "kind": "vector",
+   "notes": "Smooth vector, clubhouse on the horizon",
+   "source": "https://golfcourseprint.com/products/bethpage-black-course-new-york-signature-designs"
+  },
+  {
+   "id": "mgp-augusta",
+   "image": "img/mgp-augusta.jpg",
+   "title": "Augusta, Georgia",
+   "artist": "Minimalist Golf Prints",
+   "year": "",
+   "kind": "retro travel",
+   "notes": "Retro travel-poster pastiche, flat shapes",
+   "source": "https://minimalistgolfprints.com/products/augusta-golf-poster"
+  },
+  {
+   "id": "mgp-st-andrews",
+   "image": "img/mgp-st-andrews.jpg",
+   "title": "St Andrews, Scotland",
+   "artist": "Minimalist Golf Prints",
+   "year": "",
+   "kind": "retro travel",
+   "notes": "Retro travel-poster pastiche, script accent",
+   "source": "https://minimalistgolfprints.com/products/st-andrews-golf-print"
+  },
+  {
+   "id": "mgp-bandon",
+   "image": "img/mgp-bandon.jpg",
+   "title": "Bandon, Oregon",
+   "artist": "Minimalist Golf Prints",
+   "year": "",
+   "kind": "retro travel",
+   "notes": "Retro travel-poster pastiche, warm palette",
+   "source": "https://minimalistgolfprints.com/products/bandon-poster"
+  },
+  {
+   "id": "spreston-pebble",
+   "image": "img/spreston-pebble.jpg",
+   "title": "Minimalist Pebble Beach",
+   "artist": "S. Preston Art + Designs",
+   "year": "",
+   "kind": "minimal",
+   "notes": "One icon (the lone cypress), flat shapes, long shadow",
+   "source": "https://www.sprestondesigns.com/products/minimalist-pebble-beach-art-print"
+  },
+  {
+   "id": "spreston-oakmont",
+   "image": "img/spreston-oakmont.jpg",
+   "title": "Minimalist Oakmont CC",
+   "artist": "S. Preston Art + Designs",
+   "year": "",
+   "kind": "minimal",
+   "notes": "Church Pews bunker as a single graphic object",
+   "source": "https://www.sprestondesigns.com/products/minimalist-oakmont-country-club"
+  },
+  {
+   "id": "laboo-floating-seventh",
+   "image": "img/laboo-floating-seventh.jpg",
+   "title": "The Floating Seventh",
+   "artist": "Laboo Studio",
+   "year": "",
+   "kind": "surreal",
+   "notes": "Surreal mid-century look, grainy gradients, condensed type",
+   "source": "https://laboostudio.com/products/surreal-golf-art-print"
+  },
+  {
+   "id": "laboo-serene-green",
+   "image": "img/laboo-serene-green.jpg",
+   "title": "The Serene Green",
+   "artist": "Laboo Studio",
+   "year": "",
+   "kind": "surreal",
+   "notes": "Surreal mid-century look, muted palette",
+   "source": "https://laboostudio.com/products/mid-century-golf-wall-art"
+  },
+  {
+   "id": "mymo-north-berwick",
+   "image": "img/mymo-north-berwick.jpg",
+   "title": "North Berwick, Hole 13",
+   "artist": "Mymo Golf",
+   "year": "",
+   "kind": "watercolor map",
+   "notes": "Watercolor hole map on white, tiny type",
+   "source": "https://mymo.golf/"
+  },
+  {
+   "id": "lynch-pebble-7th",
+   "image": "img/lynch-pebble-7th.jpg",
+   "title": "Pebble Beach 7th Hole",
+   "artist": "Tom Lynch",
+   "year": "",
+   "kind": "watercolor",
+   "notes": "Traditional watercolor painting",
+   "source": "https://countryclubeditions.com/product/pebble-beach-7th-hole/"
+  },
+  {
+   "id": "18away-pacific-horizon",
+   "image": "img/18away-pacific-horizon.jpg",
+   "title": "Pacific Horizon",
+   "artist": "18Away Studio",
+   "year": "",
+   "kind": "textured",
+   "notes": "Overhead, textured like stitched fabric, tiny golfer",
+   "source": "https://18awaygolf.darkroom.com/products/1868884"
+  },
+  {
+   "id": "18away-edge-of-the-sea",
+   "image": "img/18away-edge-of-the-sea.jpg",
+   "title": "Edge of the Sea",
+   "artist": "18Away Studio",
+   "year": "",
+   "kind": "textured",
+   "notes": "Overhead, carved texture, dark moody light",
+   "source": "https://18awaygolf.darkroom.com/products/1868882"
+  },
+  {
+   "id": "daksiewicz-pebble",
+   "image": "img/daksiewicz-pebble.jpg",
+   "title": "Pebble Beach (golf course series)",
+   "artist": "Jerome Daksiewicz",
+   "year": "2013",
+   "kind": "screenprint",
+   "notes": "Screen print, whole course as a silhouette map, two grays",
+   "source": "https://www.core77.com/posts/24572"
+  },
+  {
+   "id": "daksiewicz-augusta-merion",
+   "image": "img/daksiewicz-augusta-merion.jpg",
+   "title": "Augusta and Merion",
+   "artist": "Jerome Daksiewicz",
+   "year": "2013",
+   "kind": "screenprint",
+   "notes": "Screen prints, course plans as abstract shapes",
+   "source": "https://www.core77.com/posts/24572"
+  },
+  {
+   "id": "daksiewicz-oak-hill",
+   "image": "img/daksiewicz-oak-hill.jpg",
+   "title": "Oak Hill",
+   "artist": "Jerome Daksiewicz",
+   "year": "2013",
+   "kind": "screenprint",
+   "notes": "Screen print, course plan as abstract shape",
+   "source": "https://www.core77.com/posts/24572"
+  },
+  {
+   "id": "johnson-north-berwick",
+   "image": "img/johnson-north-berwick.jpg",
+   "title": "North Berwick (LNER)",
+   "artist": "Andrew Johnson",
+   "year": "c. 1930",
+   "kind": "vintage railway",
+   "notes": "Railway poster, fashion-plate figures, big red type",
+   "source": "https://www.britishrailwayposters.com/store1/North-Berwick-p133597795"
+  },
+  {
+   "id": "newbould-north-berwick",
+   "image": "img/newbould-north-berwick.jpg",
+   "title": "North Berwick (LNER)",
+   "artist": "Frank Newbould",
+   "year": "c. 1930",
+   "kind": "vintage railway",
+   "notes": "Railway poster, bold flat color, geometric sans",
+   "source": "https://www.britishrailwayposters.com/store1/Scotland-North-Berwick-p133597742"
+  },
+  {
+   "id": "gawthorn-st-andrews",
+   "image": "img/gawthorn-st-andrews.jpg",
+   "title": "St Andrews (LNER)",
+   "artist": "H. G. Gawthorn",
+   "year": "1927",
+   "kind": "vintage railway",
+   "notes": "Railway poster, flat color figures, Art Deco type",
+   "source": "https://www.britishrailwayposters.com/store1/St-Andrews-Scotland-p133643135"
+  },
+  {
+   "id": "michael-st-andrews",
+   "image": "img/michael-st-andrews.jpg",
+   "title": "St Andrews (LNER)",
+   "artist": "Arthur C. Michael",
+   "year": "1938",
+   "kind": "vintage railway",
+   "notes": "Railway poster, painterly heroic figures",
+   "source": "https://www.britishrailwayposters.com/store1/St-Andrews-Scotland-p133643194"
+  },
+  {
+   "id": "mason-st-andrews",
+   "image": "img/mason-st-andrews.jpg",
+   "title": "St Andrews (British Railways)",
+   "artist": "Frank H. Mason",
+   "year": "1950s",
+   "kind": "vintage railway",
+   "notes": "Railway poster, loose painterly landscape",
+   "source": "https://www.britishrailwayposters.com/store1/St-Andrews-Scotland-p133626982"
+  },
+  {
+   "id": "wilkinson-gleneagles",
+   "image": "img/wilkinson-gleneagles.jpg",
+   "title": "Gleneagles Hotel (LMS)",
+   "artist": "Norman Wilkinson",
+   "year": "1920s",
+   "kind": "vintage railway",
+   "notes": "Railway poster, gorse and fairway, framed border",
+   "source": "https://www.britishrailwayposters.com/store1/Scotland-Gleneagles-Hotel-p133646939"
+  },
+  {
+   "id": "gildersleeve-grand-canyons",
+   "image": "img/gildersleeve-grand-canyons.jpg",
+   "title": "Grand Canyons (Time Out LA cover)",
+   "artist": "Owen Gildersleeve",
+   "year": "2018",
+   "kind": "cut paper",
+   "notes": "Real cut paper, type cut through layered strata",
+   "source": "https://owengildersleeve.com/portfolio/grand-canyons"
+  },
+  {
+   "id": "gildersleeve-cut-from-the-hill",
+   "image": "img/gildersleeve-cut-from-the-hill.jpg",
+   "title": "Cut from the Hill (exhibition poster)",
+   "artist": "Owen Gildersleeve",
+   "year": "2026",
+   "kind": "cut paper",
+   "notes": "Real cut paper contours, bold rounded type",
+   "source": "https://owengildersleeve.com/portfolio/perivale"
+  },
+  {
+   "id": "gildersleeve-veripale",
+   "image": "img/gildersleeve-veripale.jpg",
+   "title": "VeriPale can artwork",
+   "artist": "Owen Gildersleeve",
+   "year": "2026",
+   "kind": "cut paper",
+   "notes": "Real cut paper, one letter window into warm layers",
+   "source": "https://owengildersleeve.com/portfolio/perivale"
+  },
+  {
+   "id": "harper-nps-posters",
+   "image": "img/harper-nps-posters.jpg",
+   "title": "National Park Service posters (set of four)",
+   "artist": "Charley Harper",
+   "year": "1980s",
+   "kind": "wildcard",
+   "notes": "Wildcard: flat geometric 'minimal realism'",
+   "source": "https://www.nps.gov/subjects/hfc/charley-harper-posters.htm"
+  }
+ ]
+}

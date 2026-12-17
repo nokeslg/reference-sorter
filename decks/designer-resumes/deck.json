@@ -1,0 +1,247 @@
+{
+ "slug": "designer-resumes",
+ "title": "Designer résumés",
+ "question": "Would you want a résumé kit we sell to look like this?",
+ "tags": [
+  "type",
+  "layout",
+  "color",
+  "hierarchy",
+  "density",
+  "mood"
+ ],
+ "created": "2026-12-17",
+ "notes": "Figma example résumés, real designer résumés from a 2015 Piktochart roundup, Figma templates from Design Shack, and two plain LaTeX résumés that screening software reads well.",
+ "cards": [
+  {
+   "id": "fg-typographic",
+   "image": "img/fg-typographic.jpg",
+   "title": "Typographic statement",
+   "artist": "Figma",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Blue grotesk name with a script overlay",
+   "source": "https://www.figma.com/resource-library/resume-design-ideas/"
+  },
+  {
+   "id": "fg-modern-professional",
+   "image": "img/fg-modern-professional.jpg",
+   "title": "Modern professional",
+   "artist": "Figma",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Green gradient frame, serif type",
+   "source": "https://www.figma.com/resource-library/resume-design-ideas/"
+  },
+  {
+   "id": "fg-minimal-mono",
+   "image": "img/fg-minimal-mono.jpg",
+   "title": "Minimal monochrome",
+   "artist": "Figma",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Plain two-column sans",
+   "source": "https://www.figma.com/resource-library/resume-design-ideas/"
+  },
+  {
+   "id": "fg-geometric-blocks",
+   "image": "img/fg-geometric-blocks.jpg",
+   "title": "Modern geometric blocks",
+   "artist": "Figma",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Olive, orange and navy color blocks",
+   "source": "https://www.figma.com/resource-library/resume-design-ideas/"
+  },
+  {
+   "id": "fg-cinematic",
+   "image": "img/fg-cinematic.jpg",
+   "title": "Cinematic portfolio",
+   "artist": "Figma",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Dark photo header with pixel squares, khaki",
+   "source": "https://www.figma.com/resource-library/resume-design-ideas/"
+  },
+  {
+   "id": "fg-framed-accent",
+   "image": "img/fg-framed-accent.jpg",
+   "title": "Framed accent",
+   "artist": "Figma",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Script name with a blurred orange side strip",
+   "source": "https://www.figma.com/resource-library/resume-design-ideas/"
+  },
+  {
+   "id": "fg-playful-creative",
+   "image": "img/fg-playful-creative.jpg",
+   "title": "Playful creative",
+   "artist": "Figma",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Big outlined name, skill dots, hand drawing",
+   "source": "https://www.figma.com/resource-library/resume-design-ideas/"
+  },
+  {
+   "id": "fg-bold-colorful",
+   "image": "img/fg-bold-colorful.jpg",
+   "title": "Bold colorful graphic",
+   "artist": "Figma",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Huge green name, sun shape, skill bars",
+   "source": "https://www.figma.com/resource-library/resume-design-ideas/"
+  },
+  {
+   "id": "fg-creative-expressive",
+   "image": "img/fg-creative-expressive.jpg",
+   "title": "Creative expressive",
+   "artist": "Figma",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Photo plus lime panel with doodles",
+   "source": "https://www.figma.com/resource-library/resume-design-ideas/"
+  },
+  {
+   "id": "pk-mikha",
+   "image": "img/pk-mikha.jpg",
+   "title": "Mikha Makhoul",
+   "artist": "Mikha Makhoul",
+   "year": "2015",
+   "kind": "Résumé",
+   "notes": "Black and white grid with big serif section words",
+   "source": "https://piktochart.com/wp-content/uploads/2015/11/resume-black-and-white-6014731.jpg"
+  },
+  {
+   "id": "pk-evelien",
+   "image": "img/pk-evelien.jpg",
+   "title": "Evelien Callens",
+   "artist": "Evelien Callens",
+   "year": "2015",
+   "kind": "Résumé",
+   "notes": "Mint frame, hexagon CV mark, centered dotted spine",
+   "source": "https://piktochart.com/blog/creative-resume/"
+  },
+  {
+   "id": "pk-joseph",
+   "image": "img/pk-joseph.jpg",
+   "title": "Joseph Acena",
+   "artist": "Joseph Acena",
+   "year": "2015",
+   "kind": "Résumé",
+   "notes": "Teal and navy infographic résumé, here as a too-much contrast",
+   "source": "https://piktochart.com/blog/creative-resume/"
+  },
+  {
+   "id": "pk-patrick",
+   "image": "img/pk-patrick.jpg",
+   "title": "Patrick Rogan",
+   "artist": "Patrick Rogan",
+   "year": "2015",
+   "kind": "Résumé",
+   "notes": "Orange ribbon banners with icons",
+   "source": "https://piktochart.com/blog/creative-resume/"
+  },
+  {
+   "id": "pk-steve",
+   "image": "img/pk-steve.jpg",
+   "title": "Steve Fraschini",
+   "artist": "Steve Fraschini",
+   "year": "2015",
+   "kind": "Résumé",
+   "notes": "Hexagon logo, dot skill ratings, French",
+   "source": "https://piktochart.com/blog/creative-resume/"
+  },
+  {
+   "id": "pk-marek",
+   "image": "img/pk-marek.jpg",
+   "title": "Marek Dlugos",
+   "artist": "Marek Dlugos",
+   "year": "2015",
+   "kind": "Résumé",
+   "notes": "Cut-out photo on light grey",
+   "source": "https://piktochart.com/blog/creative-resume/"
+  },
+  {
+   "id": "pk-bradley",
+   "image": "img/pk-bradley.jpg",
+   "title": "Bradley Brooks",
+   "artist": "Bradley Brooks",
+   "year": "2015",
+   "kind": "Résumé",
+   "notes": "Black header monogram, client logos, boxed experience",
+   "source": "https://piktochart.com/blog/creative-resume/"
+  },
+  {
+   "id": "pk-leonardo",
+   "image": "img/pk-leonardo.jpg",
+   "title": "Esteban Laburos template",
+   "artist": "Leonardo Zakour",
+   "year": "2015",
+   "kind": "Résumé",
+   "notes": "Script headings and a teal skill bar chart, 2015 market template",
+   "source": "https://piktochart.com/blog/creative-resume/"
+  },
+  {
+   "id": "ds-supa",
+   "image": "img/ds-supa.jpg",
+   "title": "Supa Resume",
+   "artist": "Angelo Libero Designs",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "SaaS-style product designer template with logos and chips",
+   "source": "https://designshack.net/wp-content/uploads/Supa-Resume-Free-CV-Template-for-Figma.jpg"
+  },
+  {
+   "id": "ds-gridfolio",
+   "image": "img/ds-gridfolio.jpg",
+   "title": "Gridfolio",
+   "artist": "Design Shack listing",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Light and dark versions, card sidebar, yellow role lines",
+   "source": "https://designshack.net/wp-content/uploads/Gridfolio-Free-Designer-Figma-Resume-Template.jpg"
+  },
+  {
+   "id": "ds-elegant",
+   "image": "img/ds-elegant.jpg",
+   "title": "Elegant CV",
+   "artist": "Design Shack listing",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Spaced serif caps name in a box, skill bars",
+   "source": "https://designshack.net/wp-content/uploads/Free-Elegant-CV-Template-for-Figma.jpg"
+  },
+  {
+   "id": "ds-dark-grid",
+   "image": "img/ds-dark-grid.jpg",
+   "title": "Dark grid résumé",
+   "artist": "Design Shack listing",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Black page with ruled columns and orange heads",
+   "source": "https://designshack.net/wp-content/uploads/Free-Unique-Figma-Resume-Template.jpg"
+  },
+  {
+   "id": "gh-jake",
+   "image": "img/gh-jake.jpg",
+   "title": "Jake's Resume",
+   "artist": "Jake Gutierrez",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Plain LaTeX one-column, the screening-software standard",
+   "source": "https://github.com/jakegut/resume"
+  },
+  {
+   "id": "gh-awesome-cv",
+   "image": "img/gh-awesome-cv.jpg",
+   "title": "Awesome-CV",
+   "artist": "Byungjin Park",
+   "year": "",
+   "kind": "Résumé",
+   "notes": "Light grey LaTeX with red section accents",
+   "source": "https://github.com/posquit0/Awesome-CV"
+  }
+ ]
+}

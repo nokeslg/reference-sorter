@@ -1,0 +1,247 @@
+{
+ "slug": "case-studies",
+ "title": "Case studies",
+ "question": "Would you want your case studies to feel like this?",
+ "tags": [
+  "first screen",
+  "layout",
+  "type",
+  "image amount",
+  "length",
+  "voice"
+ ],
+ "created": "2026-12-17",
+ "notes": "First screens of 23 real case studies from 2019 to 2026: interns and new grads, senior designers at Notion, OpenAI, Netflix, Microsoft and Tumblr, and studios. Tap Where it's from to open the full page. Stats are rough counts of the whole page.",
+ "cards": [
+  {
+   "id": "rachel-chen-notion",
+   "image": "img/rachel-chen-notion.jpg",
+   "title": "Setup experience for Notion's Custom Agents",
+   "artist": "Rachel Chen",
+   "year": "2026",
+   "kind": "intern",
+   "notes": "Title, meta row and a one-line hook, then a looping GIF. ~750 words · 18 images · 3 videos.",
+   "source": "https://www.rachelchen.tech/projects/notion"
+  },
+  {
+   "id": "emmi-wu-tmobile",
+   "image": "img/emmi-wu-tmobile.jpg",
+   "title": "Building Internal Tools For T-Mobile",
+   "artist": "Emmi Wu",
+   "year": "2025",
+   "kind": "intern",
+   "notes": "Short NDA overview: brand-colour cover, title, meta row. ~190 words · 3 images.",
+   "source": "https://www.emmiwu.com/t-mobile"
+  },
+  {
+   "id": "ringger-breeze",
+   "image": "img/ringger-breeze.jpg",
+   "title": "Elevating Flight Status at Breeze Airways",
+   "artist": "Jackson Ringger",
+   "year": "2024",
+   "kind": "intern",
+   "notes": "Meta block, title, intro paragraph; story told in four acts. ~1,000 words · 15 images · 1 videos.",
+   "source": "https://chaachiedesigns.framer.website/breezeflightstatus"
+  },
+  {
+   "id": "caleb-wu-revisiondojo",
+   "image": "img/caleb-wu-revisiondojo.jpg",
+   "title": "RevisionDojo",
+   "artist": "Caleb Wu",
+   "year": "2025",
+   "kind": "intern",
+   "notes": "Logo, year, one-line traction claim; options weighed with pros and cons. ~1,000 words · 11 images.",
+   "source": "https://www.calebwu.ca/RevisionDojo"
+  },
+  {
+   "id": "justin-mason-homebase",
+   "image": "img/justin-mason-homebase.jpg",
+   "title": "Making it easy for 3.5M+ hourly workers to share when they can't work",
+   "artist": "Justin Mason",
+   "year": "2026",
+   "kind": "intern",
+   "notes": "Outcome-style headline, meta row with Claude Code, shows options not picked. ~850 words · 14 images · 14 videos.",
+   "source": "https://justinmasondesign.com/projects/homebase"
+  },
+  {
+   "id": "kinza-ghanchi-float",
+   "image": "img/kinza-ghanchi-float.jpg",
+   "title": "float",
+   "artist": "Kinza Ghanchi",
+   "year": "2026",
+   "kind": "student",
+   "notes": "Two-line opener over a hand-drawn reel; chatty, personal voice. ~1,200 words · 38 images · 2 videos.",
+   "source": "https://kinzaghanchi.com/float"
+  },
+  {
+   "id": "jackie-nam-mgb",
+   "image": "img/jackie-nam-mgb.jpg",
+   "title": "Mass General Brigham Health Plan",
+   "artist": "Jackie Nam",
+   "year": "2024",
+   "kind": "early career",
+   "notes": "Book-page layout, headline result in the first paragraph. ~1,000 words · 7 images · 4 videos.",
+   "source": "https://jackienam.com/chapters/mgb"
+  },
+  {
+   "id": "royden-so-phia",
+   "image": "img/royden-so-phia.jpg",
+   "title": "Phia",
+   "artist": "Royden So",
+   "year": "2026",
+   "kind": "intern",
+   "notes": "Full-bleed product photo, then a big impact line. ~1,900 words · 19 images · 5 videos.",
+   "source": "https://roydenso.com/phia"
+  },
+  {
+   "id": "haohui-gong-trip",
+   "image": "img/haohui-gong-trip.jpg",
+   "title": "Redesigning a Pop-Up Component to Boost Email-Based Login and Registration Success Rates",
+   "artist": "Haohui",
+   "year": "2023",
+   "kind": "intern",
+   "notes": "Huge brand wordmark on saturated colour, screens in a card. ~1,700 words · 27 images.",
+   "source": "https://haohuigong.framer.website/project/project-1"
+  },
+  {
+   "id": "destefanis-figma-make",
+   "image": "img/destefanis-figma-make.jpg",
+   "title": "Figma Make",
+   "artist": "Daniel Destefanis",
+   "year": "",
+   "kind": "senior",
+   "notes": "Almost no words: small title, tagline, then videos. ~10 words · 2 images · 8 videos.",
+   "source": "https://www.danield.design/case-studies/figma-make"
+  },
+  {
+   "id": "kosas-cinemaclub",
+   "image": "img/kosas-cinemaclub.jpg",
+   "title": "Cinema Club",
+   "artist": "Karolis Kosas",
+   "year": "",
+   "kind": "senior",
+   "notes": "No title, a one-sentence pitch as the headline, role and results lists. ~775 words · 14 images.",
+   "source": "https://karoliskosas.com/cinemaclub/"
+  },
+  {
+   "id": "phillip-lee-twitter",
+   "image": "img/phillip-lee-twitter.jpg",
+   "title": "Twitter",
+   "artist": "Phillip Lee",
+   "year": "2021",
+   "kind": "senior",
+   "notes": "Dark textured page, bracket-numbered summary blocks. ~400 words · 13 images · 7 videos.",
+   "source": "https://www.philliplee.co/twitter-dev-platform"
+  },
+  {
+   "id": "josh-mateo-spotify",
+   "image": "img/josh-mateo-spotify.jpg",
+   "title": "Building a case for infrastructure that creates scalable cohesion between brand and product",
+   "artist": "Josh Mateo",
+   "year": "",
+   "kind": "senior",
+   "notes": "Thesis sentence as the headline, mono caps meta, numbered sections. ~850 words · 28 images · 4 videos.",
+   "source": "https://joshmateo.com/work/spotify-encore.html"
+  },
+  {
+   "id": "mary-gans-entra",
+   "image": "img/mary-gans-entra.jpg",
+   "title": "Agent Identity Graph",
+   "artist": "Mary Gans",
+   "year": "2026",
+   "kind": "senior",
+   "notes": "Title, one-line summary, meta row, big rounded screenshot card. ~1,000 words · 13 images · 3 videos.",
+   "source": "https://marygans.com/case-studies/agent-identity-graph"
+  },
+  {
+   "id": "gochman-dropbox",
+   "image": "img/gochman-dropbox.jpg",
+   "title": "Dropbox",
+   "artist": "Jeffrey Gochman",
+   "year": "",
+   "kind": "senior",
+   "notes": "Plain title and summary paragraph, no image on the first screen. ~300 words · 13 images · 2 videos.",
+   "source": "https://jeffreygochman.com/dropbox.html"
+  },
+  {
+   "id": "heck-tumblr",
+   "image": "img/heck-tumblr.jpg",
+   "title": "Modernizing Reblogs at Tumblr",
+   "artist": "Bethany Heck",
+   "year": "2022",
+   "kind": "senior",
+   "notes": "Electric blue, figure caption, lettered summary columns. ~1,200 words · 23 images.",
+   "source": "https://heckhouse.com/work/refining-reblogs-at-tumblr/"
+  },
+  {
+   "id": "kyson-dana-rivian",
+   "image": "img/kyson-dana-rivian.jpg",
+   "title": "An app for electric adventures (Rivian app)",
+   "artist": "Kyson Dana",
+   "year": "2021",
+   "kind": "senior",
+   "notes": "Full-bleed photo with the headline on it; first-person story. ~250 words · 15 images.",
+   "source": "https://www.kysondana.com/work/rivian-app"
+  },
+  {
+   "id": "vanschneider-mars",
+   "image": "img/vanschneider-mars.jpg",
+   "title": "NASA Mars 2020 Mission — Logo & Identity",
+   "artist": "Tobias van Schneider / House of van Schneider",
+   "year": "2020",
+   "kind": "studio",
+   "notes": "Logo alone as the hero on white. ~190 words · 16 images.",
+   "source": "https://vanschneider.com/mars2020"
+  },
+  {
+   "id": "basement-daylight",
+   "image": "img/basement-daylight.jpg",
+   "title": "Daylight: Simplicity in Motion",
+   "artist": "basement.studio",
+   "year": "2024",
+   "kind": "studio",
+   "notes": "Meta sidebar plus an image grid, almost no copy. ~95 words · 22 images.",
+   "source": "https://basement.studio/showcase/daylight-simplicity-in-motion"
+  },
+  {
+   "id": "instrument-oura",
+   "image": "img/instrument-oura.jpg",
+   "title": "Designing a more intuitive ŌURA app",
+   "artist": "Instrument",
+   "year": "2026",
+   "kind": "studio",
+   "notes": "Huge serif title on a flat colour, nothing else on the first screen. ~375 words.",
+   "source": "https://instrument.com/work/oura-app"
+  },
+  {
+   "id": "koto-coda",
+   "image": "img/koto-coda.jpg",
+   "title": "Coda",
+   "artist": "Koto",
+   "year": "2025",
+   "kind": "studio",
+   "notes": "Sidebar section links, big brand hero, one strong line. ~200 words · 6 images.",
+   "source": "https://koto.com/projects/coda"
+  },
+  {
+   "id": "ramotion-rizzle",
+   "image": "img/ramotion-rizzle.jpg",
+   "title": "Rizzle",
+   "artist": "Ramotion",
+   "year": "",
+   "kind": "studio",
+   "notes": "Big title over a 3D brand image; metric tiles further down. ~425 words · 4 images · 14 videos.",
+   "source": "https://www.ramotion.com/rizzle-product-design/"
+  },
+  {
+   "id": "dasilva-cheers",
+   "image": "img/dasilva-cheers.jpg",
+   "title": "Cheers!",
+   "artist": "Andrea Da Silva",
+   "year": "2024",
+   "kind": "class project",
+   "notes": "Pill section nav, team photos; very process-heavy below (65 images). ~700 words · 65 images.",
+   "source": "https://adasilv2.framer.website/project_cheers"
+  }
+ ]
+}
