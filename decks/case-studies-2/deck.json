@@ -1,0 +1,538 @@
+{
+ "slug": "case-studies-2",
+ "title": "Case studies, round 2",
+ "question": "Would you borrow from this case study?",
+ "tags": [
+  "hero",
+  "structure",
+  "pacing",
+  "image use",
+  "type",
+  "length",
+  "voice"
+ ],
+ "created": "2026-12-18",
+ "notes": "52 more real case studies, none from round 1: interns and students, senior designers at Stripe, Google, Airbnb, Pinterest, Intuit, Notion and AWS, product studios, and a few experimental ones. Each picture is the first screen with three scrolled views underneath, so you can see the pacing. Tap Where it's from to open the full page.",
+ "cards": [
+  {
+   "id": "strom-awn-stripe",
+   "image": "img/strom-awn-stripe.jpg",
+   "title": "Stripe Merchant Dashboard",
+   "artist": "Matt Ström-Awn",
+   "year": "2022–24",
+   "kind": "Senior, Stripe",
+   "notes": "Senior, Stripe. Small title, then one big light/dark dashboard shot. Sections on system, theming and accessibility, mostly paired screenshots. ~750 words.",
+   "source": "https://mattstromawn.com/projects/stripe-dashboard/"
+  },
+  {
+   "id": "theophine-wealthsimple",
+   "image": "img/theophine-wealthsimple.jpg",
+   "title": "Designing Swipe Actions for Active Traders",
+   "artist": "David Theophine",
+   "year": "2026",
+   "kind": "Intern, Wealthsimple",
+   "notes": "Intern, Wealthsimple. Plain title over a live phone demo, then a role/timeline/team/tools row. Short labeled beats with interactive demos, shipped through PRs. ~900 words.",
+   "source": "https://www.davidtheophine.com/work/swipe-actions"
+  },
+  {
+   "id": "metalab-pitch",
+   "image": "img/metalab-pitch.jpg",
+   "title": "Pitch",
+   "artist": "Metalab",
+   "year": "2024–25",
+   "kind": "Studio",
+   "notes": "Studio. Giant serif name on black, a three-item meta row, then one huge animated UI collage. Almost no words, under 100.",
+   "source": "https://www.metalab.com/work/pitch"
+  },
+  {
+   "id": "radha-pingle-cmu",
+   "image": "img/radha-pingle-cmu.jpg",
+   "title": "Soundtrack of Your Life",
+   "artist": "Radha Pingle",
+   "year": "2026",
+   "kind": "Student, CMU class",
+   "notes": "Student, CMU class. No image up top: big serif title, a TL;DR facts card and an on-this-page list. Seven sections, candid about flaws. ~1,500 words.",
+   "source": "https://radhapingleportfolio.vercel.app/work/soundtrack-of-your-life"
+  },
+  {
+   "id": "crawford-yimby",
+   "image": "img/crawford-yimby.jpg",
+   "title": "YIMBY+: a development database you can explore as a city",
+   "artist": "Jack Crawford",
+   "year": "2020–26",
+   "kind": "Founder, interactive",
+   "notes": "Founder, interactive. Opens on a 3D city you can drag through time. Eleven chapters full of working demos and sliders. Very long, ~2,500 words.",
+   "source": "https://jackolivercrawford.com/projects/yimbyplus"
+  },
+  {
+   "id": "bhawalkar-intuit-search",
+   "image": "img/bhawalkar-intuit-search.jpg",
+   "title": "Rebuilding search in Intuit's data catalog",
+   "artist": "Kanchi Bhawalkar",
+   "year": "2024–26",
+   "kind": "Senior, Intuit",
+   "notes": "Senior, Intuit. Left progress rail, title, four-column meta, product UI. An \"in 60 seconds\" summary, then four decisions each with the option turned down. ~2,200 words.",
+   "source": "https://kbhawalk24.github.io/work/search-2/"
+  },
+  {
+   "id": "lulu-gao-google-play",
+   "image": "img/lulu-gao-google-play.jpg",
+   "title": "Collections by Google Play",
+   "artist": "Lulu Gao",
+   "year": "2022–24",
+   "kind": "Intern, Google",
+   "notes": "Intern, Google. Lilac hero with a grid of widget mockups and pill tags. Snapshot list, challenge, three-part solution, 93 of 579 widget iterations shown. ~1,800 words.",
+   "source": "https://lulu-gao-portfolio.webflow.io/projects/google-play-collections"
+  },
+  {
+   "id": "bakken-ikea-studio",
+   "image": "img/bakken-ikea-studio.jpg",
+   "title": "Studio (IKEA x SPACE10)",
+   "artist": "Bakken & Bæck",
+   "year": "2023–25",
+   "kind": "Studio",
+   "notes": "Studio. One big sentence as the headline, three autoplay AR videos, then a short facts table. ~450 words.",
+   "source": "https://bakkenbaeck.com/case/ikea-studio"
+  },
+  {
+   "id": "shih-lokalise",
+   "image": "img/shih-lokalise.jpg",
+   "title": "Redesigning Lokalise user onboarding",
+   "artist": "Ben Shih",
+   "year": "2024",
+   "kind": "Senior, Lokalise",
+   "notes": "Senior, Lokalise. Big dark-green rounded title on cream, overview/role/team card, looping onboarding demo. Three metrics up top, sticky contents, heavy process images. ~1,700 words.",
+   "source": "https://www.benshih.design/case-study/onboarding"
+  },
+  {
+   "id": "john-loh-pour",
+   "image": "img/john-loh-pour.jpg",
+   "title": "POUR: a Figma plugin for accessibility checks",
+   "artist": "John Loh",
+   "year": "2026",
+   "kind": "Student, design challenge",
+   "notes": "Student, design challenge. Dark page, big white title left, plugin screenshot right, sticky fact column. Problem, research, build, outcome, with a live contrast demo. ~950 words.",
+   "source": "https://7ohnloh.github.io/work/pour/index.html"
+  },
+  {
+   "id": "reff-mylow",
+   "image": "img/reff-mylow.jpg",
+   "title": "Mylow: Ask first. Shop second.",
+   "artist": "Andrew Reff",
+   "year": "2025–26",
+   "kind": "Senior, Lowe's, playful",
+   "notes": "Senior, Lowe's, playful. The whole portfolio is a golf course and each case study is a hole. Distressed title on grass, short summary, then a ten-part story. ~800 words.",
+   "source": "https://andrewreff.com/projects/mylow-ai-home-improvement-assistant"
+  },
+  {
+   "id": "tina-park-pinterest",
+   "image": "img/tina-park-pinterest.jpg",
+   "title": "Pinterest Creator Rewards",
+   "artist": "Tina Park",
+   "year": "2021–23",
+   "kind": "Senior, Pinterest",
+   "notes": "Senior, Pinterest. Near-black page, italic serif title, monospace body, outcome line under the meta. 3D phone render, diagrams of the reward rules. ~850 words.",
+   "source": "https://www.tinapark.co/work/pinterest-creator-streaks"
+  },
+  {
+   "id": "junyi-yan-roku",
+   "image": "img/junyi-yan-roku.jpg",
+   "title": "Roku Ambient Widgets",
+   "artist": "Junyi Yan",
+   "year": "2024",
+   "kind": "Intern, Roku",
+   "notes": "Intern, Roku. First screen is just the TV widget mockup; the title sits below it. About ten clips through overview, problem, three solutions, iterations. ~1,100 words.",
+   "source": "https://junyiyan.framer.website/roku-widgets"
+  },
+  {
+   "id": "fantasy-liv-golf",
+   "image": "img/fantasy-liv-golf.jpg",
+   "title": "LIV Golf: replatforming a sports league",
+   "artist": "Fantasy",
+   "year": "2025–26",
+   "kind": "Studio",
+   "notes": "Studio. Huge white title on forest green with tilted phones. Short overview, three videos, scroll-driven phone grid, big stats at the end. ~850 words.",
+   "source": "https://fantasy.co/work/liv-golf"
+  },
+  {
+   "id": "honig-microsoft-give",
+   "image": "img/honig-microsoft-give.jpg",
+   "title": "Microsoft Give",
+   "artist": "Charles Honig",
+   "year": "2024",
+   "kind": "Senior, Microsoft",
+   "notes": "Senior, Microsoft. Title, one-paragraph summary, role/year/scope row, then Teams mockups in a grey card. Left section index, three wireframe directions, before/after. 7-min read.",
+   "source": "https://charleshonig.design/give"
+  },
+  {
+   "id": "nianhan-guo-risd",
+   "image": "img/nianhan-guo-risd.jpg",
+   "title": "Unfinished Study: player research for a horror game",
+   "artist": "Nianhan Guo",
+   "year": "2026",
+   "kind": "Student, RISD",
+   "notes": "Student, RISD. Condensed serif title on cream, facts row, play button, dark game shot. Findings told as observed, changed, checked. ~750 words.",
+   "source": "https://nianhanguo.github.io/projects/unfinished-study.html"
+  },
+  {
+   "id": "milosevic-kick",
+   "image": "img/milosevic-kick.jpg",
+   "title": "Kick 3 drum synth plugin",
+   "artist": "Nenad Milosevic",
+   "year": "2024",
+   "kind": "UI designer, music plugin",
+   "notes": "UI designer, music plugin. Plain blog theme: thin title, short intro, then the dark plugin UI. Mostly sketches, explorations and interface close-ups. ~400 words.",
+   "source": "https://nenadmilosevic.co/sonic-academy/kick/"
+  },
+  {
+   "id": "shilov-instacart",
+   "image": "img/shilov-instacart.jpg",
+   "title": "From 20-page pitch deck to Top 10 CEO priority project",
+   "artist": "Dan Shilov",
+   "year": "2022–23",
+   "kind": "Design lead, Instacart",
+   "notes": "Design lead, Instacart. Story headline in huge black type, animated diagram in a green panel. Metadata row, phased timeline, workshop photos, three lessons. ~1,250 words.",
+   "source": "https://danshilov.com/portfolio/instacart-growth-platform/"
+  },
+  {
+   "id": "arohi-mittal-frappe",
+   "image": "img/arohi-mittal-frappe.jpg",
+   "title": "Frappe Cloud v2",
+   "artist": "Arohi Mittal",
+   "year": "2026",
+   "kind": "Intern, Frappe",
+   "notes": "Intern, Frappe. Monospace title, intro paragraph, four-column meta, then a product video. Linear story, mostly clips, honest about no metrics yet. ~1,000 words.",
+   "source": "https://arohim.framer.website/work/frappe-cloud-v2"
+  },
+  {
+   "id": "ustwo-dojo",
+   "image": "img/ustwo-dojo.jpg",
+   "title": "Dojo",
+   "artist": "ustwo",
+   "year": "2023–24",
+   "kind": "Studio",
+   "notes": "Studio. Full-bleed photo of a hand holding the app, short condensed title on it. Four sections with app-screen grids and studio photos. ~1,100 words.",
+   "source": "https://ustwo.com/work/dojo/"
+  },
+  {
+   "id": "almosa-notion-mail",
+   "image": "img/almosa-notion-mail.jpg",
+   "title": "Reimagining the inbox to think like you",
+   "artist": "Natalie Almosa",
+   "year": "2024–25",
+   "kind": "Designer, Notion Mail",
+   "notes": "Designer, Notion Mail. Painted sky hero with a white serif title and the inbox UI on top. Three feature sections, about eight screens, no results section. ~500 words.",
+   "source": "https://nataliealmosa.ca/notion-mail"
+  },
+  {
+   "id": "selena-yang-netflix",
+   "image": "img/selena-yang-netflix.jpg",
+   "title": "Netflix Games: awareness, community and discovery",
+   "artist": "Selena Yang",
+   "year": "2023",
+   "kind": "Intern, Netflix",
+   "notes": "Intern, Netflix. Deep green hero: yellow and white headline, role/team/impact blocks, TV mockup and a photo of her. Three mini projects. Shows \"XX million\" placeholders for NDA. ~1,000 words.",
+   "source": "https://selenas-site.webflow.io/work/selena-yang-netflix"
+  },
+  {
+   "id": "paix-riot",
+   "image": "img/paix-riot.jpg",
+   "title": "Riot Games Sites",
+   "artist": "Maria Vargas (PaixDsgn)",
+   "year": "2019–24",
+   "kind": "Lead UI, Riot Games",
+   "notes": "Lead UI, Riot Games. Huge red-orange stencil title, a joking serif intro, then one block per game with looping screen recordings. Little text, long scroll.",
+   "source": "https://paix-design.com/project/riot-games-sites"
+  },
+  {
+   "id": "roach-google-ai",
+   "image": "img/roach-google-ai.jpg",
+   "title": "From mocks to code",
+   "artist": "Ben Roach",
+   "year": "2023–26",
+   "kind": "Staff manager, Google",
+   "notes": "Staff manager, Google. Pale page, plain title and short pitch, meta column, an isometric line animation. Eight decisions in a \"temptation vs my call\" format. Mostly text, 12-min read.",
+   "source": "https://www.benroachdesign.com/work/google-ai"
+  },
+  {
+   "id": "kendrick-ma-wanderkit",
+   "image": "img/kendrick-ma-wanderkit.jpg",
+   "title": "WanderKit onboarding",
+   "artist": "Kendrick Ma",
+   "year": "2024",
+   "kind": "Intern, startup",
+   "notes": "Intern, startup. Full-bleed teal hero, big white title, tilted phones. Short chapters on IA, flow and two tested iterations, embedded prototype. ~550 words.",
+   "source": "https://kendricks-portfolio-site.webflow.io/wanderkit"
+  },
+  {
+   "id": "sanctuary-mill",
+   "image": "img/sanctuary-mill.jpg",
+   "title": "Mill",
+   "artist": "Sanctuary Computer",
+   "year": "2023–25",
+   "kind": "Studio, indie",
+   "notes": "Studio, indie. Small title over a large serif sentence, tag chips, then a full-bleed kitchen video. Six demo clips between short text, a system diagram. ~700 words.",
+   "source": "https://www.sanctuary.computer/work/mill"
+  },
+  {
+   "id": "alice-zhao-aws",
+   "image": "img/alice-zhao-aws.jpg",
+   "title": "AWS S3 Tables: turn big data into insights in one click",
+   "artist": "Alice Zhao",
+   "year": "2024",
+   "kind": "UX lead, AWS",
+   "notes": "UX lead, AWS. Outcome-style title, tag chips, two short paragraphs, then a dense console collage. Four sections with personas and journey maps. ~950 words.",
+   "source": "https://alicezhao.work/projects/s3-tables/"
+  },
+  {
+   "id": "sriya-microsoft",
+   "image": "img/sriya-microsoft.jpg",
+   "title": "Tracking Design Decisions with Copilot",
+   "artist": "Sriya Ventrapragada",
+   "year": "2025–26",
+   "kind": "Student, Georgia Tech x Microsoft",
+   "notes": "Student, Georgia Tech x Microsoft. Black page, centered serif title, meta row, purple card with the UI. Sticky section nav, workshop with 32 designers. ~1,800 words.",
+   "source": "https://sriyasfolio.framer.website/microsoft"
+  },
+  {
+   "id": "rauno-interaction",
+   "image": "img/rauno-interaction.jpg",
+   "title": "Invisible Details of Interaction Design",
+   "artist": "Rauno Freiberg",
+   "year": "2023",
+   "kind": "Design engineer, Vercel",
+   "notes": "Design engineer, Vercel. An essay, not a project: all text up top with a side contents list, then short sections each with a working prototype or clip. ~2,500 words.",
+   "source": "https://rauno.me/craft/interaction-design"
+  },
+  {
+   "id": "tong-xing-airbnb",
+   "image": "img/tong-xing-airbnb.jpg",
+   "title": "Localization for Airbnb Wishlist",
+   "artist": "Tong Xing",
+   "year": "2022–23",
+   "kind": "Lead designer, Airbnb",
+   "notes": "Lead designer, Airbnb. Fixed left sidebar listing all projects, lime hero card with ghosted type. Seven numbered sections, captioned screens. ~800 words.",
+   "source": "https://tongxingdesign.com/work/airbnb-wishlist"
+  },
+  {
+   "id": "lozano-levanta",
+   "image": "img/lozano-levanta.jpg",
+   "title": "Levanta Labs site and design system",
+   "artist": "Antoinette Lozano",
+   "year": "2025",
+   "kind": "Intern, agency",
+   "notes": "Intern, agency. Lavender hero: title left, monitor mockup right, a floating 50% stat. Long scroll with tall annotated prototype strips. ~20 images.",
+   "source": "https://antoinette-lozano.framer.ai/levanta-labs"
+  },
+  {
+   "id": "workco-epic",
+   "image": "img/workco-epic.jpg",
+   "title": "Epic Games: building a digital storefront",
+   "artist": "Work & Co",
+   "year": "2018–22",
+   "kind": "Studio",
+   "notes": "Studio. Blue band with a serif subtitle and Fortnite art, then big stat blocks and press logos. Product screens come late. ~1,000 words.",
+   "source": "https://work.co/clients/epic-games/"
+  },
+  {
+   "id": "cornacchia-availability",
+   "image": "img/cornacchia-availability.jpg",
+   "title": "Availability",
+   "artist": "Marco Cornacchia",
+   "year": "2020–22",
+   "kind": "Founding designer, startup",
+   "notes": "Founding designer, startup. First screen is text only: title, role/team/tools, context. Then clickable coded demo tiles and lots of iteration shots. ~1,000 words.",
+   "source": "https://www.marco.fyi/work/availability"
+  },
+  {
+   "id": "min-lee-tesla",
+   "image": "img/min-lee-tesla.jpg",
+   "title": "SyncSpot: Tesla charging from app to station",
+   "artist": "Min Lee",
+   "year": "2025",
+   "kind": "Student, ArtCenter",
+   "notes": "Student, ArtCenter. Small title, then a full-width car cockpit photo with the screen. Discover, define, deliver, test tabs with survey and usability scores. Long. Photos may be AI-made.",
+   "source": "https://minlee.framer.website/tesla"
+  },
+  {
+   "id": "bleibtgleich-velor",
+   "image": "img/bleibtgleich-velor.jpg",
+   "title": "Velor Dating App",
+   "artist": "Maksym Ponomarenko (bleibtgleich)",
+   "year": "2025–26",
+   "kind": "Freelance, experimental",
+   "notes": "Freelance, experimental. Mostly white first screen with one big title and a tiny info column. One paragraph, then 25 image slides. Almost no process.",
+   "source": "https://bleibtgleich.dev/works/velor-app"
+  },
+  {
+   "id": "kanukuntla-gmail",
+   "image": "img/kanukuntla-gmail.jpg",
+   "title": "Modernizing Gmail's People Card",
+   "artist": "Anuhya Kanukuntla",
+   "year": "2023–24",
+   "kind": "Designer, Google Workspace",
+   "notes": "Designer, Google Workspace. Grainy near-black page, Google icon row, white title, mint Gmail collage. Clickable contents, mostly GIFs and screens, little text. ~1,000 words.",
+   "source": "https://anuhyakanukuntla.design/hover-card-new"
+  },
+  {
+   "id": "hailie-atkinson-claro",
+   "image": "img/hailie-atkinson-claro.jpg",
+   "title": "Claró: support for immigrant parents",
+   "artist": "Hailie Atkinson",
+   "year": "2025",
+   "kind": "Student, designathon",
+   "notes": "Student, designathon. Blue banner with a cloud mascot, then overview. All-caps sections from problem to results, wireframes low to high fidelity, video demos. ~950 words.",
+   "source": "https://hailieatkinson.framer.website/claro"
+  },
+  {
+   "id": "lazarev-elva",
+   "image": "img/lazarev-elva.jpg",
+   "title": "Elva: voice AI video editor app",
+   "artist": "Lazarev",
+   "year": "2026",
+   "kind": "Agency",
+   "notes": "Agency. Long SEO-style headline in condensed type over a black video panel. Six sections with numbered mockups, then an FAQ and a sales form. ~1,500 words.",
+   "source": "https://www.lazarev.agency/cases/ai-video-editor-app-design"
+  },
+  {
+   "id": "rahul-jain-meet",
+   "image": "img/rahul-jain-meet.jpg",
+   "title": "Google Meet: live transcription and translated captions",
+   "artist": "Rahul Jain",
+   "year": "2021–22",
+   "kind": "Designer, Google Meet",
+   "notes": "Designer, Google Meet. Serif title with a summary beside it, then Meet UI in a light-blue card. Two sub-projects with goals, principles, iterations. ~1,400 words.",
+   "source": "https://rahuljain.framer.website/casestudy-meet"
+  },
+  {
+   "id": "alyna-tang-fidelity",
+   "image": "img/alyna-tang-fidelity.jpg",
+   "title": "DocHive documentation platform redesign",
+   "artist": "Alyna Tang",
+   "year": "2024",
+   "kind": "Intern, Fidelity",
+   "notes": "Intern, Fidelity. Light title, short intro, role/industry/duration, a grey UI card. Numbered challenges, approach, results. ~750 words, close to a template.",
+   "source": "https://alynatang.framer.website/doc-hive"
+  },
+  {
+   "id": "ulrych-sportelo",
+   "image": "img/ulrych-sportelo.jpg",
+   "title": "Sportelo: product redesign for a sports platform",
+   "artist": "Kristian Ulrych",
+   "year": "2025–26",
+   "kind": "Freelance",
+   "notes": "Freelance. Near-black page, large serif sentence as the headline, four-column meta, full-width photo. Overview, challenge, approach, outcome. ~400 words.",
+   "source": "https://www.ulrychkristian.cz/work/sportelo"
+  },
+  {
+   "id": "bhargava-quickbooks",
+   "image": "img/bhargava-quickbooks.jpg",
+   "title": "Sales Orders in QuickBooks Online",
+   "artist": "Anuj Bhargava",
+   "year": "2025–26",
+   "kind": "Senior, Intuit",
+   "notes": "Senior, Intuit. Opens with a short intro video, then a long left contents list and highlight bullets. Factory photos mixed with product screens. 2,000+ words.",
+   "source": "https://anujbhargava.online/work/sales-orders/"
+  },
+  {
+   "id": "delia-li-claimmentor",
+   "image": "img/delia-li-claimmentor.jpg",
+   "title": "ClaimMentor dashboard redesign",
+   "artist": "Delia Li",
+   "year": "2024",
+   "kind": "Intern, startup",
+   "notes": "Intern, startup. Plain template: big title and one flat dashboard screenshot. Story, features, research quotes, captioned screens. ~1,300 words.",
+   "source": "https://delia-li.github.io/portfolio/projects/4-claimmentor-dashboard-redesign"
+  },
+  {
+   "id": "locomotive-finalfinal",
+   "image": "img/locomotive-finalfinal.jpg",
+   "title": "FinalFinal: built for the people behind the music",
+   "artist": "Locomotive",
+   "year": "2025",
+   "kind": "Studio, music",
+   "notes": "Studio, music. Big serif wordmark-style title on white with sparse meta columns, noisy gradient card. Film, device sections, credits. Marketing site, not the app. ~800 words.",
+   "source": "https://locomotive.ca/en/work/finalfinal"
+  },
+  {
+   "id": "stamatiou-stocketa",
+   "image": "img/stamatiou-stocketa.jpg",
+   "title": "Stocketa: the app I designed, built and never launched",
+   "artist": "Paul Stamatiou",
+   "year": "2023",
+   "kind": "Senior, solo project",
+   "notes": "Senior, solo project. Blog layout: small title, phone video with a chapter picker. Very long first-person story with dozens of screens and pitch slides.",
+   "source": "https://paulstamatiou.com/stocketa"
+  },
+  {
+   "id": "sid-krishnan-gt",
+   "image": "img/sid-krishnan-gt.jpg",
+   "title": "International Student Hub",
+   "artist": "Sid Krishnan",
+   "year": "2024",
+   "kind": "Student, Georgia Tech club",
+   "notes": "Student, Georgia Tech club. Hand-drawn icon nav, collage of navy and gold mockups over a photo; no title on first screen. Research-heavy middle, big unexplained stats. Long.",
+   "source": "https://sidkrishnan.framer.website/bog-international-case-study"
+  },
+  {
+   "id": "bakken-sanity",
+   "image": "img/bakken-sanity.jpg",
+   "title": "Sanity: a structured media library",
+   "artist": "Bakken & Bæck",
+   "year": "2025",
+   "kind": "Studio",
+   "notes": "Studio. Same template as IKEA Studio: sentence headline, three dark UI clips, two short paragraphs. ~200 words.",
+   "source": "https://bakkenbaeck.com/case/sanity"
+  },
+  {
+   "id": "kumawat-cisco",
+   "image": "img/kumawat-cisco.jpg",
+   "title": "Alert Violation Timeline",
+   "artist": "Lakshya Kumawat",
+   "year": "2023",
+   "kind": "Designer, Cisco",
+   "notes": "Designer, Cisco. Centered bold title, timeline UI on a purple gradient card. Classic background, persona, discovery, ideation, final, specs. ~1,300 words.",
+   "source": "https://lakshyakumawat.com/projects/alert_timeline"
+  },
+  {
+   "id": "leona-lai-teams",
+   "image": "img/leona-lai-teams.jpg",
+   "title": "Microsoft Teams: reducing context-switching",
+   "artist": "Leona Lai",
+   "year": "2024",
+   "kind": "Student, UCSD",
+   "notes": "Student, UCSD. Huge black title and subtitle, tilted Teams mockups on a purple band. Classic personas, wireframes, testing. ~800 words.",
+   "source": "https://leonalaidesigns.framer.website/case3-microsoft"
+  },
+  {
+   "id": "halo-lab-rytmo",
+   "image": "img/halo-lab-rytmo.jpg",
+   "title": "Rytmo: heart monitoring app",
+   "artist": "Halo Lab",
+   "year": "2024–25",
+   "kind": "Agency",
+   "notes": "Agency. Navy hero with a big white claim and app screens, glossy 3D heart. Standard agency template: challenge, process, results, testimonial. ~900 words.",
+   "source": "https://www.halo-lab.com/projects/rytmo"
+  },
+  {
+   "id": "claire-lin-nowadays",
+   "image": "img/claire-lin-nowadays.jpg",
+   "title": "Nowadays concept app",
+   "artist": "Claire Lin",
+   "year": "2025",
+   "kind": "Student, RISD",
+   "notes": "Student, RISD. Cargo site: small title left, short text right, a phone on grey. Then a run of captioned app screens. A few hundred words.",
+   "source": "https://clairelin.cargo.site/nowadays"
+  },
+  {
+   "id": "inkswitch-muse",
+   "image": "img/inkswitch-muse.jpg",
+   "title": "Muse: designing a studio for ideas",
+   "artist": "Ink & Switch",
+   "year": "2019",
+   "kind": "Research lab, long-form",
+   "notes": "Research lab, long-form. Serif essay with credits in the margin and a tour video up top, then about 30 short interaction clips. Several thousand words. Older, the extreme of long-form.",
+   "source": "https://www.inkandswitch.com/muse/"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+# Case studies, round 2 (Dec 18)
+
+52 real case studies, none repeated from round 1. Each line: designer, project, who they were, link.
+
+- **Matt Ström-Awn**, Stripe Merchant Dashboard (Senior, Stripe, 2022–24): https://mattstromawn.com/projects/stripe-dashboard/
+- **David Theophine**, Designing Swipe Actions for Active Traders (Intern, Wealthsimple, 2026): https://www.davidtheophine.com/work/swipe-actions
+- **Metalab**, Pitch (Studio, 2024–25): https://www.metalab.com/work/pitch
+- **Radha Pingle**, Soundtrack of Your Life (Student, CMU class, 2026): https://radhapingleportfolio.vercel.app/work/soundtrack-of-your-life
+- **Jack Crawford**, YIMBY+: a development database you can explore as a city (Founder, interactive, 2020–26): https://jackolivercrawford.com/projects/yimbyplus
+- **Kanchi Bhawalkar**, Rebuilding search in Intuit's data catalog (Senior, Intuit, 2024–26): https://kbhawalk24.github.io/work/search-2/
+- **Lulu Gao**, Collections by Google Play (Intern, Google, 2022–24): https://lulu-gao-portfolio.webflow.io/projects/google-play-collections
+- **Bakken & Bæck**, Studio (IKEA x SPACE10) (Studio, 2023–25): https://bakkenbaeck.com/case/ikea-studio
+- **Ben Shih**, Redesigning Lokalise user onboarding (Senior, Lokalise, 2024): https://www.benshih.design/case-study/onboarding
+- **John Loh**, POUR: a Figma plugin for accessibility checks (Student, design challenge, 2026): https://7ohnloh.github.io/work/pour/index.html
+- **Andrew Reff**, Mylow: Ask first. Shop second. (Senior, Lowe's, playful, 2025–26): https://andrewreff.com/projects/mylow-ai-home-improvement-assistant
+- **Tina Park**, Pinterest Creator Rewards (Senior, Pinterest, 2021–23): https://www.tinapark.co/work/pinterest-creator-streaks
+- **Junyi Yan**, Roku Ambient Widgets (Intern, Roku, 2024): https://junyiyan.framer.website/roku-widgets
+- **Fantasy**, LIV Golf: replatforming a sports league (Studio, 2025–26): https://fantasy.co/work/liv-golf
+- **Charles Honig**, Microsoft Give (Senior, Microsoft, 2024): https://charleshonig.design/give
+- **Nianhan Guo**, Unfinished Study: player research for a horror game (Student, RISD, 2026): https://nianhanguo.github.io/projects/unfinished-study.html
+- **Nenad Milosevic**, Kick 3 drum synth plugin (UI designer, music plugin, 2024): https://nenadmilosevic.co/sonic-academy/kick/
+- **Dan Shilov**, From 20-page pitch deck to Top 10 CEO priority project (Design lead, Instacart, 2022–23): https://danshilov.com/portfolio/instacart-growth-platform/
+- **Arohi Mittal**, Frappe Cloud v2 (Intern, Frappe, 2026): https://arohim.framer.website/work/frappe-cloud-v2
+- **ustwo**, Dojo (Studio, 2023–24): https://ustwo.com/work/dojo/
+- **Natalie Almosa**, Reimagining the inbox to think like you (Designer, Notion Mail, 2024–25): https://nataliealmosa.ca/notion-mail
+- **Selena Yang**, Netflix Games: awareness, community and discovery (Intern, Netflix, 2023): https://selenas-site.webflow.io/work/selena-yang-netflix
+- **Maria Vargas (PaixDsgn)**, Riot Games Sites (Lead UI, Riot Games, 2019–24): https://paix-design.com/project/riot-games-sites
+- **Ben Roach**, From mocks to code (Staff manager, Google, 2023–26): https://www.benroachdesign.com/work/google-ai
+- **Kendrick Ma**, WanderKit onboarding (Intern, startup, 2024): https://kendricks-portfolio-site.webflow.io/wanderkit
+- **Sanctuary Computer**, Mill (Studio, indie, 2023–25): https://www.sanctuary.computer/work/mill
+- **Alice Zhao**, AWS S3 Tables: turn big data into insights in one click (UX lead, AWS, 2024): https://alicezhao.work/projects/s3-tables/
+- **Sriya Ventrapragada**, Tracking Design Decisions with Copilot (Student, Georgia Tech x Microsoft, 2025–26): https://sriyasfolio.framer.website/microsoft
+- **Rauno Freiberg**, Invisible Details of Interaction Design (Design engineer, Vercel, 2023): https://rauno.me/craft/interaction-design
+- **Tong Xing**, Localization for Airbnb Wishlist (Lead designer, Airbnb, 2022–23): https://tongxingdesign.com/work/airbnb-wishlist
+- **Antoinette Lozano**, Levanta Labs site and design system (Intern, agency, 2025): https://antoinette-lozano.framer.ai/levanta-labs
+- **Work & Co**, Epic Games: building a digital storefront (Studio, 2018–22): https://work.co/clients/epic-games/
+- **Marco Cornacchia**, Availability (Founding designer, startup, 2020–22): https://www.marco.fyi/work/availability
+- **Min Lee**, SyncSpot: Tesla charging from app to station (Student, ArtCenter, 2025): https://minlee.framer.website/tesla
+- **Maksym Ponomarenko (bleibtgleich)**, Velor Dating App (Freelance, experimental, 2025–26): https://bleibtgleich.dev/works/velor-app
+- **Anuhya Kanukuntla**, Modernizing Gmail's People Card (Designer, Google Workspace, 2023–24): https://anuhyakanukuntla.design/hover-card-new
+- **Hailie Atkinson**, Claró: support for immigrant parents (Student, designathon, 2025): https://hailieatkinson.framer.website/claro
+- **Lazarev**, Elva: voice AI video editor app (Agency, 2026): https://www.lazarev.agency/cases/ai-video-editor-app-design
+- **Rahul Jain**, Google Meet: live transcription and translated captions (Designer, Google Meet, 2021–22): https://rahuljain.framer.website/casestudy-meet
+- **Alyna Tang**, DocHive documentation platform redesign (Intern, Fidelity, 2024): https://alynatang.framer.website/doc-hive
+- **Kristian Ulrych**, Sportelo: product redesign for a sports platform (Freelance, 2025–26): https://www.ulrychkristian.cz/work/sportelo
+- **Anuj Bhargava**, Sales Orders in QuickBooks Online (Senior, Intuit, 2025–26): https://anujbhargava.online/work/sales-orders/
+- **Delia Li**, ClaimMentor dashboard redesign (Intern, startup, 2024): https://delia-li.github.io/portfolio/projects/4-claimmentor-dashboard-redesign
+- **Locomotive**, FinalFinal: built for the people behind the music (Studio, music, 2025): https://locomotive.ca/en/work/finalfinal
+- **Paul Stamatiou**, Stocketa: the app I designed, built and never launched (Senior, solo project, 2023): https://paulstamatiou.com/stocketa
+- **Sid Krishnan**, International Student Hub (Student, Georgia Tech club, 2024): https://sidkrishnan.framer.website/bog-international-case-study
+- **Bakken & Bæck**, Sanity: a structured media library (Studio, 2025): https://bakkenbaeck.com/case/sanity
+- **Lakshya Kumawat**, Alert Violation Timeline (Designer, Cisco, 2023): https://lakshyakumawat.com/projects/alert_timeline
+- **Leona Lai**, Microsoft Teams: reducing context-switching (Student, UCSD, 2024): https://leonalaidesigns.framer.website/case3-microsoft
+- **Halo Lab**, Rytmo: heart monitoring app (Agency, 2024–25): https://www.halo-lab.com/projects/rytmo
+- **Claire Lin**, Nowadays concept app (Student, RISD, 2025): https://clairelin.cargo.site/nowadays
+- **Ink & Switch**, Muse: designing a studio for ideas (Research lab, long-form, 2019): https://www.inkandswitch.com/muse/
