@@ -1,6 +1,6 @@
 // App shell is cached; deck lists and deck files always try the network first,
 // so a newly pushed deck shows up the next time the app opens with signal.
-const SHELL = "sorter-shell-v1797525930";
+const SHELL = "sorter-shell-v1798684489";
 const IMAGES = "sorter-images-v1";
 const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 

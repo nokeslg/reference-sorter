@@ -1,0 +1,301 @@
+{
+ "slug": "type-for-spines",
+ "title": "Typefaces for spines",
+ "question": "Would you want the titles on your Year in Books spines set in this typeface?",
+ "tags": [
+  "serif",
+  "sans",
+  "display",
+  "mood"
+ ],
+ "cards": [
+  {
+   "id": "gloock",
+   "image": "img/gloock.jpg",
+   "title": "Gloock",
+   "artist": "Google Fonts (free to use)",
+   "kind": "High-contrast display serif",
+   "notes": "Sharp, high-contrast serif with heavy strokes. Reads like a bold literary hardcover.",
+   "source": "https://fonts.google.com/specimen/Gloock"
+  },
+  {
+   "id": "young-serif",
+   "image": "img/young-serif.jpg",
+   "title": "Young Serif",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Heavy old-style serif",
+   "notes": "Chunky, warm old-style serif. Friendly, a little vintage.",
+   "source": "https://fonts.google.com/specimen/Young+Serif"
+  },
+  {
+   "id": "bodoni-moda",
+   "image": "img/bodoni-moda.jpg",
+   "title": "Bodoni Moda",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Didone serif",
+   "notes": "Classic Bodoni: thin hairlines against thick stems. Fashion and classics.",
+   "source": "https://fonts.google.com/specimen/Bodoni+Moda"
+  },
+  {
+   "id": "cormorant",
+   "image": "img/cormorant.jpg",
+   "title": "Cormorant Garamond",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Garamond-style serif",
+   "notes": "Fine, elegant Garamond with long strokes. Quiet and literary.",
+   "source": "https://fonts.google.com/specimen/Cormorant+Garamond"
+  },
+  {
+   "id": "eb-garamond",
+   "image": "img/eb-garamond.jpg",
+   "title": "EB Garamond",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Garamond book serif",
+   "notes": "The classic book face. Calm and familiar, close to real Penguin and Folio interiors.",
+   "source": "https://fonts.google.com/specimen/EB+Garamond"
+  },
+  {
+   "id": "cinzel",
+   "image": "img/cinzel.jpg",
+   "title": "Cinzel",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Roman inscription capitals",
+   "notes": "Capitals only, carved Roman letters. Very Folio and fantasy, set in caps on every book here.",
+   "source": "https://fonts.google.com/specimen/Cinzel"
+  },
+  {
+   "id": "marcellus",
+   "image": "img/marcellus.jpg",
+   "title": "Marcellus",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Flared capitals",
+   "notes": "Flared, chiselled letters with a slight art deco feel.",
+   "source": "https://fonts.google.com/specimen/Marcellus"
+  },
+  {
+   "id": "prata",
+   "image": "img/prata.jpg",
+   "title": "Prata",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Didone serif",
+   "notes": "Compact Didone with ball ends. Bookish and a bit romantic.",
+   "source": "https://fonts.google.com/specimen/Prata"
+  },
+  {
+   "id": "im-fell",
+   "image": "img/im-fell.jpg",
+   "title": "IM Fell English",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Old letterpress serif",
+   "notes": "Rough, uneven old printing type. Gothic and antique.",
+   "source": "https://fonts.google.com/specimen/IM+Fell+English"
+  },
+  {
+   "id": "abril",
+   "image": "img/abril.jpg",
+   "title": "Abril Fatface",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Fat face serif",
+   "notes": "Very heavy Victorian-poster serif. Loud.",
+   "source": "https://fonts.google.com/specimen/Abril+Fatface"
+  },
+  {
+   "id": "rozha",
+   "image": "img/rozha.jpg",
+   "title": "Rozha One",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Heavy high-contrast serif",
+   "notes": "Dense, high-contrast display serif. Dramatic, near Abril.",
+   "source": "https://fonts.google.com/specimen/Rozha+One"
+  },
+  {
+   "id": "instrument-serif",
+   "image": "img/instrument-serif.jpg",
+   "title": "Instrument Serif",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Narrow display serif",
+   "notes": "Slim, slightly condensed serif popular on 2024 to 2026 websites.",
+   "source": "https://fonts.google.com/specimen/Instrument+Serif"
+  },
+  {
+   "id": "gilda",
+   "image": "img/gilda.jpg",
+   "title": "Gilda Display",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Light display serif",
+   "notes": "Light, airy serif with small contrast. Gentle classic.",
+   "source": "https://fonts.google.com/specimen/Gilda+Display"
+  },
+  {
+   "id": "playfair",
+   "image": "img/playfair.jpg",
+   "title": "Playfair Display",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Transitional display serif",
+   "notes": "Bold high-contrast serif used on a lot of templates. Here as a check.",
+   "source": "https://fonts.google.com/specimen/Playfair+Display"
+  },
+  {
+   "id": "dm-serif",
+   "image": "img/dm-serif.jpg",
+   "title": "DM Serif Display",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Display serif",
+   "notes": "The serif some spines use now. Here as a check.",
+   "source": "https://fonts.google.com/specimen/DM+Serif+Display"
+  },
+  {
+   "id": "fraunces",
+   "image": "img/fraunces.jpg",
+   "title": "Fraunces",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Soft old-style serif",
+   "notes": "Soft, bouncy serif some spines use now. Here as a check.",
+   "source": "https://fonts.google.com/specimen/Fraunces"
+  },
+  {
+   "id": "archivo-wide",
+   "image": "img/archivo-wide.jpg",
+   "title": "Archivo Expanded",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Wide grotesk sans",
+   "notes": "The wide sans the reviewer flagged as repeating. Here as a check.",
+   "source": "https://fonts.google.com/specimen/Archivo"
+  },
+  {
+   "id": "schibsted",
+   "image": "img/schibsted.jpg",
+   "title": "Schibsted Grotesk",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Grotesk sans",
+   "notes": "Solid newspaper grotesk. Plain and confident.",
+   "source": "https://fonts.google.com/specimen/Schibsted+Grotesk"
+  },
+  {
+   "id": "familjen",
+   "image": "img/familjen.jpg",
+   "title": "Familjen Grotesk",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Quirky grotesk sans",
+   "notes": "Grotesk with odd, ink-trap details. Indie press feel.",
+   "source": "https://fonts.google.com/specimen/Familjen+Grotesk"
+  },
+  {
+   "id": "instrument-sans",
+   "image": "img/instrument-sans.jpg",
+   "title": "Instrument Sans",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Neutral sans",
+   "notes": "Clean, slightly narrow sans. Very modern web.",
+   "source": "https://fonts.google.com/specimen/Instrument+Sans"
+  },
+  {
+   "id": "jost",
+   "image": "img/jost.jpg",
+   "title": "Jost",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Geometric sans",
+   "notes": "Futura-like geometric. Mid-century paperback modern.",
+   "source": "https://fonts.google.com/specimen/Jost"
+  },
+  {
+   "id": "tenor",
+   "image": "img/tenor.jpg",
+   "title": "Tenor Sans",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Humanist sans",
+   "notes": "Elegant sans with classical proportions. Quiet.",
+   "source": "https://fonts.google.com/specimen/Tenor+Sans"
+  },
+  {
+   "id": "league-spartan",
+   "image": "img/league-spartan.jpg",
+   "title": "League Spartan",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Heavy geometric sans",
+   "notes": "Bold geometric, Futura Bold-like. Punchy.",
+   "source": "https://fonts.google.com/specimen/League+Spartan"
+  },
+  {
+   "id": "bricolage",
+   "image": "img/bricolage.jpg",
+   "title": "Bricolage Grotesque",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Expressive grotesk",
+   "notes": "Trendy grotesk with tight, quirky shapes.",
+   "source": "https://fonts.google.com/specimen/Bricolage+Grotesque"
+  },
+  {
+   "id": "limelight",
+   "image": "img/limelight.jpg",
+   "title": "Limelight",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Art deco display",
+   "notes": "1930s deco poster letters. Glamorous, theatrical.",
+   "source": "https://fonts.google.com/specimen/Limelight"
+  },
+  {
+   "id": "poiret",
+   "image": "img/poiret.jpg",
+   "title": "Poiret One",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Thin art deco",
+   "notes": "Hairline geometric deco. Delicate.",
+   "source": "https://fonts.google.com/specimen/Poiret+One"
+  },
+  {
+   "id": "special-elite",
+   "image": "img/special-elite.jpg",
+   "title": "Special Elite",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Typewriter",
+   "notes": "Worn typewriter type. Thriller, horror, case-file mood.",
+   "source": "https://fonts.google.com/specimen/Special+Elite"
+  },
+  {
+   "id": "pirata",
+   "image": "img/pirata.jpg",
+   "title": "Pirata One",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Display blackletter",
+   "notes": "Readable blackletter. Gothic and metal.",
+   "source": "https://fonts.google.com/specimen/Pirata+One"
+  },
+  {
+   "id": "unifraktur",
+   "image": "img/unifraktur.jpg",
+   "title": "UnifrakturMaguntia",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Traditional blackletter",
+   "notes": "Full Fraktur. Very gothic, hard to read in caps.",
+   "source": "https://fonts.google.com/specimen/UnifrakturMaguntia"
+  },
+  {
+   "id": "italiana",
+   "image": "img/italiana.jpg",
+   "title": "Italiana",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Thin display serif",
+   "notes": "Thin, high-fashion caps and lowercase. Light.",
+   "source": "https://fonts.google.com/specimen/Italiana"
+  },
+  {
+   "id": "space-mono",
+   "image": "img/space-mono.jpg",
+   "title": "Space Mono",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Monospace",
+   "notes": "Bold mono with geometric quirks. Technical, sci-fi.",
+   "source": "https://fonts.google.com/specimen/Space+Mono"
+  },
+  {
+   "id": "chivo",
+   "image": "img/chivo.jpg",
+   "title": "Chivo",
+   "artist": "Google Fonts (free to use)",
+   "kind": "Heavy grotesk",
+   "notes": "Bold, slightly squat grotesk. Strong and plain.",
+   "source": "https://fonts.google.com/specimen/Chivo"
+  }
+ ]
+}

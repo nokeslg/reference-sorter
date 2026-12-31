@@ -1,0 +1,115 @@
+{
+ "slug": "cursor-cat-2",
+ "title": "Cursor cat, round 2",
+ "question": "Would you put this cat on your homepage?",
+ "tags": [
+  "style",
+  "outline",
+  "color",
+  "size",
+  "spot",
+  "behavior"
+ ],
+ "cards": [
+  {
+   "id": "three-up",
+   "image": "img/three-up.jpg",
+   "title": "All three side by side",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "comparison",
+   "notes": "Shadow ink, cream ink and 1-bit at the same size on your #111. Say yes to the one you'd ship.",
+   "source": ""
+  },
+  {
+   "id": "shadow-hero",
+   "image": "img/shadow-hero.jpg",
+   "title": "Shadow ink",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "direction",
+   "notes": "black cat, crisp magenta ink line, cream slit eyes. Built from the shadow cat you liked, glow tightened so it stays sharp when small.",
+   "source": ""
+  },
+  {
+   "id": "shadow-glance",
+   "image": "img/shadow-glance.jpg",
+   "title": "Shadow ink, head turn",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "behavior",
+   "notes": "only the head follows the cursor: left, center, right.",
+   "source": ""
+  },
+  {
+   "id": "shadow-sizes",
+   "image": "img/shadow-sizes.jpg",
+   "title": "Shadow ink at real size",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "size",
+   "notes": "retina crops: 56px in the bottom corner, 84px peeking over a project card, 40px sitting on the logo.",
+   "source": ""
+  },
+  {
+   "id": "cream-hero",
+   "image": "img/cream-hero.jpg",
+   "title": "Cream ink",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "direction",
+   "notes": "flat two-tone cream with a thick black ink line and black eyes. The toon cat you liked, light face moved front so no gray mask.",
+   "source": ""
+  },
+  {
+   "id": "cream-glance",
+   "image": "img/cream-glance.jpg",
+   "title": "Cream ink, head turn",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "behavior",
+   "notes": "same head-only turn toward the cursor.",
+   "source": ""
+  },
+  {
+   "id": "cream-sizes",
+   "image": "img/cream-sizes.jpg",
+   "title": "Cream ink at real size",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "size",
+   "notes": "same three spots: corner 56px, over a card 84px, on the logo 40px. Brightest of the three on a dark page.",
+   "source": ""
+  },
+  {
+   "id": "bit-hero",
+   "image": "img/bit-hero.jpg",
+   "title": "1-bit magenta",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "direction",
+   "notes": "one ink, magenta Bayer dots, dithered at the final pixel size so it stays crisp. Shading on the right side only.",
+   "source": ""
+  },
+  {
+   "id": "bit-glance",
+   "image": "img/bit-glance.jpg",
+   "title": "1-bit, head turn",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "behavior",
+   "notes": "head turn in 1-bit; in code this would be 3 to 5 sprite frames.",
+   "source": ""
+  },
+  {
+   "id": "bit-sizes",
+   "image": "img/bit-sizes.jpg",
+   "title": "1-bit at real size",
+   "artist": "Claude (Blender, round 2)",
+   "year": "2026",
+   "kind": "size",
+   "notes": "2x2 device pixel dots at 56px, 84px and 40px. Reads as pixel art, loses the eyes most at 40px.",
+   "source": ""
+  }
+ ]
+}

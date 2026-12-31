@@ -1,0 +1,205 @@
+{
+ "slug": "closed-park-maps",
+ "title": "Closed park maps",
+ "question": "Would you want a closed park map to feel like this?",
+ "tags": [
+  "color",
+  "type",
+  "texture",
+  "layout",
+  "detail",
+  "mood"
+ ],
+ "cards": [
+  {
+   "id": "fantasy-island-1970",
+   "image": "img/fantasy-island-1970.jpg",
+   "title": "Fantasy Island souvenir map",
+   "artist": "Unknown, Fantasy Island park",
+   "year": "c. 1970",
+   "kind": "souvenir map",
+   "notes": "Hand-drawn cartoon park map in marker colours; park closed 2019",
+   "source": "https://curtiswrightmaps.com/product/fantasy-island/"
+  },
+  {
+   "id": "kings-island-1972",
+   "image": "img/kings-island-1972.jpg",
+   "title": "Kings Island opening-year map",
+   "artist": "Taft Broadcasting",
+   "year": "1972",
+   "kind": "promotional map",
+   "notes": "Painted bird's-eye view with banner labels",
+   "source": "https://curtiswrightmaps.com/product/kings-island-americas-family-entertainment-center/"
+  },
+  {
+   "id": "disneyland-mckim-1958",
+   "image": "img/disneyland-mckim-1958.jpg",
+   "title": "Disneyland souvenir map",
+   "artist": "Sam McKim",
+   "year": "1958",
+   "kind": "souvenir map",
+   "notes": "Dense painted bird's-eye with a character border",
+   "source": "https://mapdesign.icaci.org/tag/theme-parks/"
+  },
+  {
+   "id": "expo67-bank-montreal",
+   "image": "img/expo67-bank-montreal.jpg",
+   "title": "Expo 67 site plan",
+   "artist": "George E. Porcell Enterprises",
+   "year": "1966",
+   "kind": "fair plan",
+   "notes": "Flat colour-coded plan with a pavilion index; the fair closed",
+   "source": "https://curtiswrightmaps.com/product/expo-67-carte-map/"
+  },
+  {
+   "id": "coney-island-1906",
+   "image": "img/coney-island-1906.jpg",
+   "title": "Bird's eye view of Coney Island",
+   "artist": "John G. Mark",
+   "year": "1906",
+   "kind": "bird's-eye print",
+   "notes": "Sepia engraving with Luna Park and Dreamland numbered",
+   "source": "https://worldmapsonline.com/historic-map-coney-island-ny-1906"
+  },
+  {
+   "id": "sanborn-circular-coasters",
+   "image": "img/sanborn-circular-coasters.jpg",
+   "title": "Early coasters on fire insurance maps",
+   "artist": "Sanborn Map Co., via vacanfield",
+   "year": "1884-1892",
+   "kind": "survey plan",
+   "notes": "Dashed outlines of circular coasters with a scale bar",
+   "source": "https://vacanfield.github.io/ride-pat/maps.html"
+  },
+  {
+   "id": "nolli-rome-1748",
+   "image": "img/nolli-rome-1748.jpg",
+   "title": "La Pianta Grande di Roma",
+   "artist": "Giambattista Nolli",
+   "year": "1748",
+   "kind": "engraved plan",
+   "notes": "Engraved street plan beside a drawing of ruins",
+   "source": "https://www.clevelandart.org/art/423512"
+  },
+  {
+   "id": "riverview-aerial-1931",
+   "image": "img/riverview-aerial-1931.jpg",
+   "title": "Riverview Park from the air",
+   "artist": "Chicago Aerial Survey Co.",
+   "year": "1931",
+   "kind": "aerial photo",
+   "notes": "Black and white aerial of the coasters; park closed 1967",
+   "source": "https://images.chicagohistory.org/asset/19421"
+  },
+  {
+   "id": "coaster-patent-1898",
+   "image": "img/coaster-patent-1898.jpg",
+   "title": "Roller coaster patent print",
+   "artist": "Animato, from E. Prescott's patent",
+   "year": "1898 / now",
+   "kind": "patent print",
+   "notes": "White line patent drawing on chalkboard black",
+   "source": "https://animato.uk/products/roller-coaster-patent"
+  },
+  {
+   "id": "archambault-nyc",
+   "image": "img/archambault-nyc.jpg",
+   "title": "New York City circle map",
+   "artist": "Archie Archambault",
+   "year": "now",
+   "kind": "letterpress map",
+   "notes": "Places drawn as circles, black line on white",
+   "source": "https://store.moma.org/products/new-york-map-print"
+  },
+  {
+   "id": "herb-lester-skies-above",
+   "image": "img/herb-lester-skies-above.jpg",
+   "title": "The Skies Above",
+   "artist": "Herb Lester Associates, Beth Mathews",
+   "year": "2023",
+   "kind": "illustrated guide",
+   "notes": "Two-colour guide styled like a classified file",
+   "source": "https://www.herblester.com/products/the-skies-above"
+  },
+  {
+   "id": "dkng-grand-canyon",
+   "image": "img/dkng-grand-canyon.jpg",
+   "title": "Grand Canyon National Park",
+   "artist": "DKNG",
+   "year": "2016",
+   "kind": "screenprint",
+   "notes": "Four-colour layered screenprint with texture",
+   "source": "https://dkngstudios.com/blog/2016/8/31/grand-canyon-national-park-poster"
+  },
+  {
+   "id": "mondo-warriors",
+   "image": "img/mondo-warriors.jpg",
+   "title": "The Warriors",
+   "artist": "Dave Arcade for Mondo",
+   "year": "2024",
+   "kind": "screenprint",
+   "notes": "8-colour isometric pile-up, Coney Island gang film",
+   "source": "https://mondoshop.com/products/the-warriors-poster"
+  },
+  {
+   "id": "sfno-jester-coaster",
+   "image": "img/sfno-jester-coaster.jpg",
+   "title": "The Jester, Six Flags New Orleans",
+   "artist": "Matthew Christopher, Abandoned America",
+   "year": "now",
+   "kind": "photograph",
+   "notes": "Overgrown coaster at dusk; park closed 2005",
+   "source": "https://www.atlasobscura.com/articles/abandoned-america-new-orleans-six-flags-jazzland"
+  },
+  {
+   "id": "sfno-ferris-wheel",
+   "image": "img/sfno-ferris-wheel.jpg",
+   "title": "Big Easy Ferris wheel",
+   "artist": "Matthew Christopher, Abandoned America",
+   "year": "now",
+   "kind": "photograph",
+   "notes": "Dead-centre abandoned Ferris wheel, flat grey sky",
+   "source": "https://www.atlasobscura.com/articles/abandoned-america-new-orleans-six-flags-jazzland"
+  },
+  {
+   "id": "osh-geauga-lake-tee",
+   "image": "img/osh-geauga-lake-tee.jpg",
+   "title": "Geauga Lake tee",
+   "artist": "Old School Shirts",
+   "year": "now",
+   "kind": "shirt",
+   "notes": "Retro script logo of a closed Ohio park",
+   "source": "https://oldschoolshirts.com/products/geauga-lake"
+  },
+  {
+   "id": "osh-enchanted-forest-map-tee",
+   "image": "img/osh-enchanted-forest-map-tee.jpg",
+   "title": "Enchanted Forest map tee",
+   "artist": "Old School Shirts",
+   "year": "now",
+   "kind": "shirt",
+   "notes": "Old park map printed on a shirt",
+   "source": "https://oldschoolshirts.com/products/enchanted-forest-map-tee"
+  },
+  {
+   "id": "phoenix-coaster-layout-posters",
+   "image": "img/phoenix-coaster-layout-posters.jpg",
+   "title": "Coaster layout posters",
+   "artist": "ThePhoenixFactory",
+   "year": "now",
+   "kind": "layout poster",
+   "notes": "Track layouts on themed posters, shown in rendered rooms",
+   "source": "https://www.etsy.com/shop/ThePhoenixFactory"
+  },
+  {
+   "id": "zazzle-cyclone-poster",
+   "image": "img/zazzle-cyclone-poster.jpg",
+   "title": "Coney Island Cyclone poster",
+   "artist": "RENcraft on Zazzle",
+   "year": "now",
+   "kind": "photo poster",
+   "notes": "Filtered photo of a coaster drop",
+   "source": "https://www.zazzle.co.uk/coney_island_cyclone_poster-228474441399035130"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "slug": "cursor-cat",
+ "title": "Cursor cat",
+ "question": "Would you want this cat on your homepage?",
+ "tags": [
+  "style",
+  "color",
+  "pose",
+  "size",
+  "behavior",
+  "mood"
+ ],
+ "cards": [
+  {
+   "id": "rim-shadow",
+   "image": "img/rim-shadow.jpg",
+   "title": "Shadow cat with a magenta rim",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "my look",
+   "notes": "rim light. Pure black body, only the edge glows in your #F7014C, yellow slit eyes. Made for a dark site.",
+   "source": ""
+  },
+  {
+   "id": "glance-sequence",
+   "image": "img/glance-sequence.jpg",
+   "title": "Head turns toward the cursor",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "behavior",
+   "notes": "glance. Sits still and only turns its head to follow the pointer, like page-mascot. No chasing.",
+   "source": ""
+  },
+  {
+   "id": "toon-ink",
+   "image": "img/toon-ink.jpg",
+   "title": "Cream toon cat with ink outline",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "my look",
+   "notes": "flat toon. Two-tone cream, thick black outline, big black eyes. The friendliest one.",
+   "source": ""
+  },
+  {
+   "id": "peek-ink",
+   "image": "img/peek-ink.jpg",
+   "title": "Peeking over the edge",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "pose",
+   "notes": "peek. Only the head and paws show, as if it's hiding behind the footer or a card.",
+   "source": ""
+  },
+  {
+   "id": "clay-black-loaf",
+   "image": "img/clay-black-loaf.jpg",
+   "title": "Black loaf, asleep",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "pose",
+   "notes": "loaf. Tucked-in sleeping cat with glowing slit eyes. Idle state for when the cursor stops.",
+   "source": ""
+  },
+  {
+   "id": "clay-magenta",
+   "image": "img/clay-magenta.jpg",
+   "title": "Magenta clay cat",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "my look",
+   "notes": "clay. Soft matte clay in your accent color with glossy black eyes.",
+   "source": ""
+  },
+  {
+   "id": "lowpoly",
+   "image": "img/lowpoly.jpg",
+   "title": "Low-poly cat",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "my look",
+   "notes": "low-poly. About 450 flat faces, dark with a magenta rim. Reads like a PS1 model.",
+   "source": ""
+  },
+  {
+   "id": "papercraft",
+   "image": "img/papercraft.jpg",
+   "title": "Folded paper cat",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "my look",
+   "notes": "papercraft. Tan paper with fold lines, like a cut-and-fold paper model.",
+   "source": ""
+  },
+  {
+   "id": "vinyl-toy",
+   "image": "img/vinyl-toy.jpg",
+   "title": "Glossy vinyl toy",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "my look",
+   "notes": "vinyl. Shiny black designer-toy finish, no muzzle, very simple.",
+   "source": ""
+  },
+  {
+   "id": "dither-1bit",
+   "image": "img/dither-1bit.jpg",
+   "title": "1-bit dithered cat",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "my look",
+   "notes": "dither. One ink, magenta pixels only, like old Mac or Game Boy art. Closest to the oneko feel.",
+   "source": ""
+  },
+  {
+   "id": "size-corner-56px",
+   "image": "img/size-corner-56px.jpg",
+   "title": "56px in the bottom corner",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "size",
+   "notes": "small corner. True size on a laptop next to a real cursor: sits by the last project card.",
+   "source": ""
+  },
+  {
+   "id": "size-footer-peek-84px",
+   "image": "img/size-footer-peek-84px.jpg",
+   "title": "84px peeking from the footer",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "size",
+   "notes": "bottom edge. Bigger, only the top half shows above the page edge.",
+   "source": ""
+  },
+  {
+   "id": "size-on-logo-40px",
+   "image": "img/size-on-logo-40px.jpg",
+   "title": "40px sitting on the logo",
+   "artist": "Claude (Blender test)",
+   "year": "2026",
+   "kind": "size",
+   "notes": "on the logo. Tiny cat perched on the wordmark in the top bar.",
+   "source": ""
+  },
+  {
+   "id": "ref-oneko-codrops",
+   "image": "img/ref-oneko-codrops.jpg",
+   "title": "Oneko, the classic chasing cat",
+   "artist": "Dhruv Suthar (after Neko, 1989)",
+   "year": "2026",
+   "kind": "reference",
+   "notes": "pixel chaser. The 1989 desktop cat that runs after the pointer, rebuilt for the web.",
+   "source": "https://tympanus.net/codrops/discover/oneko/"
+  },
+  {
+   "id": "ref-page-mascot-styles",
+   "image": "img/ref-page-mascot-styles.jpg",
+   "title": "page-mascot character styles",
+   "artist": "Kamran Ahmed",
+   "year": "2026",
+   "kind": "reference",
+   "notes": "head tracking. Open-source mascot whose head follows the cursor, turns off on phones and for reduced motion.",
+   "source": "https://github.com/nilbuild/page-mascot"
+  },
+  {
+   "id": "ref-github-octocat-2",
+   "image": "img/ref-github-octocat-2.jpg",
+   "title": "Octocat 2.0",
+   "artist": "GitHub",
+   "year": "2025",
+   "kind": "reference",
+   "notes": "brand mascot. GitHub's redrawn Octocat in flat 3D.",
+   "source": "https://brand.github.com/graphic-elements/mascots"
+  },
+  {
+   "id": "ref-github-copilot-blender",
+   "image": "img/ref-github-copilot-blender.jpg",
+   "title": "Copilot app mascot",
+   "artist": "Cameron Foxley for GitHub",
+   "year": "2025",
+   "kind": "reference",
+   "notes": "Blender to flat. Modeled in Blender, shown as a simple flat silhouette.",
+   "source": "https://80.lv/articles/new-github-copilot-app-mascot-was-created-in-blender"
+  },
+  {
+   "id": "ref-rive-teddy-login",
+   "image": "img/ref-rive-teddy-login.jpg",
+   "title": "Teddy login bear",
+   "artist": "JcToon (Rive)",
+   "year": "2021",
+   "kind": "reference",
+   "notes": "login reaction. Eyes follow what you type, covers its eyes on the password field.",
+   "source": "https://rive.app/blog/animated-login-screen-design"
+  },
+  {
+   "id": "ref-framer-cursor-pet",
+   "image": "img/ref-framer-cursor-pet.jpg",
+   "title": "Cursor Pet",
+   "artist": "Aidan Looker (Framer)",
+   "year": "2025",
+   "kind": "reference",
+   "notes": "pixel pet. Framer component: a pixel cat that follows, naps and can be petted.",
+   "source": "https://www.framer.com/marketplace/components/cursor-pet/"
+  },
+  {
+   "id": "ref-framer-interactive-pets",
+   "image": "img/ref-framer-interactive-pets.jpg",
+   "title": "Interactive 3D Pet",
+   "artist": "Saadat Ali (Framer)",
+   "year": "2025",
+   "kind": "reference",
+   "notes": "soft 3D blobs. Generic rounded 3D pets, here as a contrast.",
+   "source": "https://www.framer.com/marketplace/components/interactive-3d-pet/"
+  }
+ ]
+}

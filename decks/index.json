@@ -1,5 +1,35 @@
 [
  {
+  "slug": "pet-prints",
+  "title": "Pet prints",
+  "blurb": "Name-and-breed prints, bestselling pet portraits, riso dogs, breed charts and vintage dog posters",
+  "added": "2026-12-26"
+ },
+ {
+  "slug": "game-day-valentines",
+  "title": "Game day Valentine's printables",
+  "blurb": "Printable party games that sell, old football programs, game day posters and valentines",
+  "added": "2026-12-26"
+ },
+ {
+  "slug": "type-for-spines",
+  "title": "Typefaces for spines",
+  "blurb": "32 free typefaces, each set on five real book spines in the poster colours",
+  "added": "2026-12-26"
+ },
+ {
+  "slug": "closed-park-maps",
+  "title": "Closed park maps",
+  "blurb": "Old souvenir and fair maps, survey plans, aerials, screenprints, abandoned park photos and what sells now",
+  "added": "2026-12-25"
+ },
+ {
+  "slug": "book-spines",
+  "title": "Book spines by genre",
+  "blurb": "Real spine designs across romantasy, literary, thriller, classic, horror, sci-fi, romance and nonfiction",
+  "added": "2026-12-25"
+ },
+ {
   "slug": "case-studies-2",
   "title": "Case studies, round 2",
   "blurb": "52 more real case studies with scrolled views, from interns to senior designers, studios and experiments",
@@ -25,14 +55,26 @@
  },
  {
   "slug": "designer-resumes",
-  "title": "Designer résumés",
-  "blurb": "Real designer résumés, Figma templates and plain screening-friendly ones",
+  "title": "Designer r\u00e9sum\u00e9s",
+  "blurb": "Real designer r\u00e9sum\u00e9s, Figma templates and plain screening-friendly ones",
   "added": "2026-12-17"
  },
  {
   "slug": "lake-depth-maps",
   "title": "Lake depth maps",
   "blurb": "Lake depth posters, wood maps, old fishing charts and Scottish survey plates",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "cursor-cat",
+  "title": "Cursor cat",
+  "blurb": "Cat looks for the portfolio homepage, real cursor mascots and true-size mockups",
+  "added": "2026-12-17"
+ },
+ {
+  "slug": "cursor-cat-2",
+  "title": "Cursor cat, round 2",
+  "blurb": "Three refined cat directions from your yeses, with the head turn and real sizes",
   "added": "2026-12-17"
  }
 ]

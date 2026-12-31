@@ -1,0 +1,275 @@
+{
+ "slug": "pet-prints",
+ "title": "Pet prints",
+ "question": "Would you want our name-and-breed pet prints to feel like this?",
+ "tags": [
+  "color",
+  "line",
+  "type",
+  "texture",
+  "layout",
+  "mood"
+ ],
+ "cards": [
+  {
+   "id": "paintandtail-quincy",
+   "image": "img/paintandtail-quincy.jpg",
+   "title": "Name over a photo portrait",
+   "artist": "PaintandTail (Etsy)",
+   "year": "",
+   "kind": "Custom pet portrait",
+   "notes": "Photo-real pet on a flat color, clean sans name; this shop has 20.7k sales",
+   "source": "https://www.etsy.com/listing/1723770936"
+  },
+  {
+   "id": "paintandtail-willow",
+   "image": "img/paintandtail-willow.jpg",
+   "title": "Script name, photo portrait",
+   "artist": "PaintandTail (Etsy)",
+   "year": "",
+   "kind": "Custom pet portrait",
+   "notes": "Same bestselling style with a white script name on pink",
+   "source": "https://www.etsy.com/listing/1138585914"
+  },
+  {
+   "id": "geogia-louis",
+   "image": "img/geogia-louis.jpg",
+   "title": "Scribble line portrait",
+   "artist": "GeoGiaDesign (Etsy)",
+   "year": "",
+   "kind": "Custom pet portrait",
+   "notes": "Loose black scribble line on a pale ground with a script name",
+   "source": "https://www.etsy.com/listing/1516361977/custom-dog-portrait-line-art-pet"
+  },
+  {
+   "id": "costanza-nyme",
+   "image": "img/costanza-nyme.jpg",
+   "title": "Pet and owner",
+   "artist": "Costanza Tonini Design (Etsy)",
+   "year": "",
+   "kind": "Custom pet portrait",
+   "notes": "Flat vector owner hugging the dog, faceless person, script name",
+   "source": "https://www.etsy.com/listing/646170722"
+  },
+  {
+   "id": "ethicstitch-cora",
+   "image": "img/ethicstitch-cora.jpg",
+   "title": "Line art on a color block",
+   "artist": "EthicStitchFinds (Etsy)",
+   "year": "",
+   "kind": "Custom pet portrait",
+   "notes": "Thin outline over a muted color block, hearts and script; 11k shop sales",
+   "source": "https://www.etsy.com/listing/1653647300"
+  },
+  {
+   "id": "crownpaw-general",
+   "image": "img/crownpaw-general.jpg",
+   "title": "The General",
+   "artist": "Crown & Paw",
+   "year": "",
+   "kind": "Custom pet canvas",
+   "notes": "Pet face dropped onto an old military portrait; the big Facebook advertiser",
+   "source": "https://www.crownandpaw.com/products/the-general-custom-pet-canvas"
+  },
+  {
+   "id": "popyourpup-woofer",
+   "image": "img/popyourpup-woofer.jpg",
+   "title": "Woofer Adams",
+   "artist": "Pop Your Pup",
+   "year": "",
+   "kind": "Custom pet canvas",
+   "notes": "Pet face on a pop culture costume, photo composite",
+   "source": "https://www.popyourpup.com/products/woofer-adams-framed-canvas"
+  },
+  {
+   "id": "purrmutt-scottish-gent",
+   "image": "img/purrmutt-scottish-gent.jpg",
+   "title": "Scottish Gent",
+   "artist": "Purr & Mutt",
+   "year": "",
+   "kind": "Custom pet portrait",
+   "notes": "Moody painted costume portrait with a glossy AI-style finish",
+   "source": "https://purrandmutt.com/products/scottish-gent-custom-vintage-pet-portrait"
+  },
+  {
+   "id": "westwillow-zoey",
+   "image": "img/westwillow-zoey.jpg",
+   "title": "Custom pet blanket",
+   "artist": "West & Willow",
+   "year": "",
+   "kind": "Custom pet blanket",
+   "notes": "Cut-paper style head with a small spaced caps name, printed on fleece",
+   "source": "https://www.westandwillow.com/products/custom-pet-blanket"
+  },
+  {
+   "id": "sophie-allport",
+   "image": "img/sophie-allport.jpg",
+   "title": "Personalised dog print",
+   "artist": "Sophie Allport",
+   "year": "",
+   "kind": "Personalised breed print",
+   "notes": "Tiny breed drawing on striped mats in painted frames, very traditional",
+   "source": "https://www.sophieallport.com/products/personalised-dog-print"
+  },
+  {
+   "id": "evelyn-bails",
+   "image": "img/evelyn-bails.jpg",
+   "title": "Personalized dog print",
+   "artist": "Evelyn Henson",
+   "year": "",
+   "kind": "Personalized breed print",
+   "notes": "Loose watercolor dog with a hand-lettered name, scalloped gold frame",
+   "source": "https://www.evelynhenson.com/products/personalized-dog-fine-art-print"
+  },
+  {
+   "id": "typecast-monty",
+   "image": "img/typecast-monty.jpg",
+   "title": "Personalised dog breed print",
+   "artist": "The Typecast Gallery",
+   "year": "",
+   "kind": "Personalised breed print",
+   "notes": "Breed silhouette with a red bandana over a slab serif name, kraft paper",
+   "source": "https://www.notonthehighstreet.com/thetypecastgallery/product/personalised-dog-breed-art-print"
+  },
+  {
+   "id": "charlotte-oneline",
+   "image": "img/charlotte-oneline.jpg",
+   "title": "One-line dog portraits",
+   "artist": "Charlotte Cooper Creative",
+   "year": "",
+   "kind": "Personalised line print",
+   "notes": "Single continuous black line on white, a gallery wall of breeds",
+   "source": "https://www.notonthehighstreet.com/splashandline/product/personalised-dog-portrait-print"
+  },
+  {
+   "id": "ug-blueprint-maddie",
+   "image": "img/ug-blueprint-maddie.jpg",
+   "title": "Personalized Dog Blueprints",
+   "artist": "Uncommon Goods",
+   "year": "",
+   "kind": "Personalized breed print",
+   "notes": "Breed drawn as an architect's blueprint, with stats and the name in the title block",
+   "source": "https://www.uncommongoods.com/product/personalized-dog-blueprints"
+  },
+  {
+   "id": "naomi-dogs-riso",
+   "image": "img/naomi-dogs-riso.jpg",
+   "title": "Dog risograph print",
+   "artist": "Naomi Wilkinson",
+   "year": "",
+   "kind": "Risograph print",
+   "notes": "Bright riso inks on green, many breeds with simple marks for fur",
+   "source": "https://www.fredaldous.co.uk/products/dog-risograph-print"
+  },
+  {
+   "id": "naomi-sighthounds",
+   "image": "img/naomi-sighthounds.jpg",
+   "title": "Sight Hound riso print",
+   "artist": "Naomi Wilkinson",
+   "year": "",
+   "kind": "Risograph print",
+   "notes": "Fluorescent orange ground, sighthounds in sweaters, grainy ink",
+   "source": "https://hunterpaperco.com/products/sight-hound-a3-riso-print"
+  },
+  {
+   "id": "strangford-big-stretch",
+   "image": "img/strangford-big-stretch.jpg",
+   "title": "Big Stretch",
+   "artist": "Strangford",
+   "year": "",
+   "kind": "Risograph print",
+   "notes": "Two long orange dogs drawn with tiny hatch marks, lots of white paper",
+   "source": "https://irishdesignshop.com/products/big-stretch-riso-print"
+  },
+  {
+   "id": "zazzle-boston",
+   "image": "img/zazzle-boston.jpg",
+   "title": "Retro Boston Terrier poster",
+   "artist": "DoodleDeDoo (Zazzle)",
+   "year": "",
+   "kind": "Breed poster",
+   "notes": "Glossy retro vector head, sunburst stripes, breed name in caps",
+   "source": "https://www.zazzle.co.uk/retro_boston_terrier_portrait_poster-256155066412299708"
+  },
+  {
+   "id": "lydia-dogs-alphabet",
+   "image": "img/lydia-dogs-alphabet.jpg",
+   "title": "Dogs Alphabet",
+   "artist": "Lydia Nichols for 55 Hi's",
+   "year": "",
+   "kind": "Breed chart poster",
+   "notes": "A to Z of breeds in a two-color cartoon style with short facts",
+   "source": "https://www.55his.com/products/dogs-alphabet-poster"
+  },
+  {
+   "id": "koson-pekingese",
+   "image": "img/koson-pekingese.jpg",
+   "title": "Pekingese Dog and Bush Warbler",
+   "artist": "Ohara Koson, c. 1930",
+   "year": "",
+   "kind": "Japanese woodblock print",
+   "notes": "Soft graded sky, red cushion, fine fur lines",
+   "source": "https://printjapan.com/prints/koson-pekingese-dog-and-bush-warbler-04eeqz15"
+  },
+  {
+   "id": "josh-brill",
+   "image": "img/josh-brill.jpg",
+   "title": "Minimalist dog breed posters",
+   "artist": "Josh Brill",
+   "year": "",
+   "kind": "Breed poster",
+   "notes": "Breeds built from flat geometric shapes in grays",
+   "source": "https://design-milk.com/minimalist-dog-breed-posters-from-josh-brill/"
+  },
+  {
+   "id": "jenny-johns",
+   "image": "img/jenny-johns.jpg",
+   "title": "Bernese mountain dog",
+   "artist": "Jenny Johns",
+   "year": "",
+   "kind": "Breed illustration",
+   "notes": "Flat shapes with thin outline gaps on a yellow ground",
+   "source": "https://design-milk.com/modern-dog-illustrations-by-jenny-johns/"
+  },
+  {
+   "id": "rocket68-pug",
+   "image": "img/rocket68-pug.jpg",
+   "title": "Pug Dog Print",
+   "artist": "Rocket 68",
+   "year": "",
+   "kind": "Art print",
+   "notes": "Mid-century cut shapes and grain, small pug silhouette under a tree",
+   "source": "https://www.notonthehighstreet.com/rocket68/product/pug-dog-print"
+  },
+  {
+   "id": "popchart-cats",
+   "image": "img/popchart-cats.jpg",
+   "title": "Cats, Categorized",
+   "artist": "Pop Chart",
+   "year": "",
+   "kind": "Breed chart poster",
+   "notes": "Every cat breed as a flat illustration on a branching chart",
+   "source": "https://www.popchart.co/products/cats-categorized"
+  },
+  {
+   "id": "adg-bird-dog",
+   "image": "img/adg-bird-dog.jpg",
+   "title": "Nothing Gets Past My Bird Dog",
+   "artist": "Anderson Design Group",
+   "year": "",
+   "kind": "Vintage-style poster",
+   "notes": "Travel-poster screenprint look with a big shaded title",
+   "source": "https://www.andersondesigngroupstore.com/blogs/news/animal-lovers-vintage-poster-art-of-pups-kitties-all-our-favorite-critters"
+  },
+  {
+   "id": "adg-weenie",
+   "image": "img/adg-weenie.jpg",
+   "title": "I Dream of Weenie",
+   "artist": "Anderson Design Group",
+   "year": "",
+   "kind": "Vintage-style poster",
+   "notes": "Flat shapes, grain and a pun title, mid-century travel style",
+   "source": "https://www.andersondesigngroupstore.com/blogs/news/animal-lovers-vintage-poster-art-of-pups-kitties-all-our-favorite-critters"
+  }
+ ]
+}

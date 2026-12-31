@@ -1,0 +1,285 @@
+{
+ "slug": "book-spines",
+ "title": "Book spines by genre",
+ "question": "Would you want the books on your Year in Books poster to look like this?",
+ "tags": [
+  "type",
+  "color",
+  "art-on-spine",
+  "foil-pattern",
+  "layout",
+  "mood"
+ ],
+ "cards": [
+  {
+   "id": "folio-dune",
+   "image": "img/folio-dune.jpg",
+   "title": "Dune books 1 to 5",
+   "artist": "Folio Society",
+   "year": "2015-2023",
+   "kind": "Science fiction",
+   "notes": "Huge blocky display title runs the full spine, author and publisher tucked in small caps at each end. Pale cloth in a different tint per book.",
+   "source": "https://www.foliosociety.com/usa/the-dune-collection"
+  },
+  {
+   "id": "folio-stephen-king",
+   "image": "img/folio-stephen-king.jpg",
+   "title": "Pet Sematary and Carrie",
+   "artist": "Folio Society",
+   "year": "2018-2019",
+   "kind": "Horror",
+   "notes": "Black cloth, red author name stacked at the top, white serif title in caps. The cover art stops at the spine edge.",
+   "source": "https://www.foliosociety.com/usa/the-stephen-king-collection"
+  },
+  {
+   "id": "folio-heyer",
+   "image": "img/folio-heyer.jpg",
+   "title": "Georgette Heyer novels",
+   "artist": "Folio Society",
+   "year": "2023",
+   "kind": "Romance",
+   "notes": "Bright cloth with gold ornaments either side of a small oval monogram. Author left, title right, all centred.",
+   "source": "https://www.foliosociety.com/usa/the-georgette-heyer-collection"
+  },
+  {
+   "id": "folio-christie",
+   "image": "img/folio-christie.jpg",
+   "title": "Agatha Christie collection",
+   "artist": "Folio Society",
+   "year": "2010s-2024",
+   "kind": "Thriller and crime",
+   "notes": "Black spines, the author name in a different bright colour on each book, short title set right. Reads like a set of labels.",
+   "source": "https://www.foliosociety.com/usa/folio-agatha-christie-collection"
+  },
+  {
+   "id": "folio-murakami",
+   "image": "img/folio-murakami.jpg",
+   "title": "Murakami collection",
+   "artist": "Folio Society",
+   "year": "2016-2024",
+   "kind": "Literary fiction",
+   "notes": "Each book its own saturated cloth colour with thin art-deco lettering and a tiny emblem at the head.",
+   "source": "https://www.foliosociety.com/usa/the-murakami-collection"
+  },
+  {
+   "id": "folio-morgenstern",
+   "image": "img/folio-morgenstern.jpg",
+   "title": "The Night Circus and The Starless Sea",
+   "artist": "Folio Society",
+   "year": "2023",
+   "kind": "Romantasy and fantasy",
+   "notes": "Dark cloth, gold foil title, red author line, a small gold symbol at the top (a playing card, a bee).",
+   "source": "https://www.foliosociety.com/usa/the-erin-morgenstern-collection"
+  },
+  {
+   "id": "folio-bronte",
+   "image": "img/folio-bronte.jpg",
+   "title": "The Brontë novels",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Classic",
+   "notes": "Grey cloth, quiet gold serif title in upper and lower case, black branch art crossing the spine.",
+   "source": "https://www.foliosociety.com/usa/the-bronte-collection"
+  },
+  {
+   "id": "folio-culture",
+   "image": "img/folio-culture.jpg",
+   "title": "Iain M. Banks, Culture novels",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Science fiction",
+   "notes": "Speckled cloth in blue, red and green, a small geometric icon under the author, title in rounded caps in a matching ink.",
+   "source": "https://www.foliosociety.com/usa/the-culture-series"
+  },
+  {
+   "id": "folio-shirley-jackson",
+   "image": "img/folio-shirley-jackson.jpg",
+   "title": "Shirley Jackson collection",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Horror",
+   "notes": "The painted cover wraps right round the spine, with the title in coloured caps over the image.",
+   "source": "https://www.foliosociety.com/usa/the-shirley-jackson-collection"
+  },
+  {
+   "id": "folio-baldwin",
+   "image": "img/folio-baldwin.jpg",
+   "title": "Giovanni's Room and If Beale Street Could Talk",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Literary fiction",
+   "notes": "Flat yellow and blue spines, plain italic serif title, author in a second colour. Very little else.",
+   "source": "https://www.foliosociety.com/usa/the-james-baldwin-collection"
+  },
+  {
+   "id": "folio-bond",
+   "image": "img/folio-bond.jpg",
+   "title": "James Bond novels",
+   "artist": "Folio Society",
+   "year": "2010s",
+   "kind": "Thriller and crime",
+   "notes": "Dark grey cloth, a round 007 badge at one end, white title over orange author, publisher badge at the other end.",
+   "source": "https://www.foliosociety.com/usa/the-james-bond-collection"
+  },
+  {
+   "id": "folio-madeline-miller",
+   "image": "img/folio-madeline-miller.jpg",
+   "title": "Circe and The Song of Achilles",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Romantasy and fantasy",
+   "notes": "Painted art wraps the whole spine, gold italic script title. The most like a mainstream special edition.",
+   "source": "https://www.foliosociety.com/usa/the-madeline-miller-collection"
+  },
+  {
+   "id": "folio-mccarthy",
+   "image": "img/folio-mccarthy.jpg",
+   "title": "Cormac McCarthy collection",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Literary fiction",
+   "notes": "Bold flat shapes in red, black and gold run across the spines, with plain serif caps on top.",
+   "source": "https://www.foliosociety.com/usa/the-cormac-mccarthy-collection"
+  },
+  {
+   "id": "folio-austen",
+   "image": "img/folio-austen.jpg",
+   "title": "Jane Austen novels",
+   "artist": "Folio Society",
+   "year": "2010s",
+   "kind": "Romance",
+   "notes": "Pale cloth printed with flowers, each book in its own ink colour, with only gold monogram initials instead of a title.",
+   "source": "https://www.foliosociety.com/usa/jane-austen-the-complete-novels"
+  },
+  {
+   "id": "folio-foundation",
+   "image": "img/folio-foundation.jpg",
+   "title": "The Foundation Trilogy",
+   "artist": "Folio Society",
+   "year": "2010s",
+   "kind": "Science fiction",
+   "notes": "Grey cloth, tall squared-off retro sci-fi lettering, a small black sun icon under the author.",
+   "source": "https://www.foliosociety.com/usa/the-foundation-trilogy"
+  },
+  {
+   "id": "folio-gothic-horror",
+   "image": "img/folio-gothic-horror.jpg",
+   "title": "Frankenstein and Dracula",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Horror",
+   "notes": "Teal and black cloth, serif caps title, a slice of the cover drawing creeping onto the spine.",
+   "source": "https://www.foliosociety.com/usa/the-gothic-horror-collection"
+  },
+  {
+   "id": "folio-heroes",
+   "image": "img/folio-heroes.jpg",
+   "title": "Band of Brothers and Masters of the Air",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Memoir and nonfiction",
+   "notes": "A black and white photo wraps the spine, big condensed yellow title. Documentary feel.",
+   "source": "https://www.foliosociety.com/usa/heroes-of-the-second-world-war"
+  },
+  {
+   "id": "folio-clarke",
+   "image": "img/folio-clarke.jpg",
+   "title": "Susanna Clarke collection",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Romantasy and fantasy",
+   "notes": "Black cloth with gold hand-drawn lettering running the full length, volume number set at the end.",
+   "source": "https://www.foliosociety.com/usa/the-susanna-clarke-collection"
+  },
+  {
+   "id": "folio-cosmos",
+   "image": "img/folio-cosmos.jpg",
+   "title": "The Planets and The Universe",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Memoir and nonfiction",
+   "notes": "Full-bleed space photos wrap the spine, thin white sans title.",
+   "source": "https://www.foliosociety.com/usa/the-cosmos-collection"
+  },
+  {
+   "id": "folio-tolkien",
+   "image": "img/folio-tolkien.jpg",
+   "title": "Tolkien collection",
+   "artist": "Folio Society",
+   "year": "2010s",
+   "kind": "Romantasy and fantasy",
+   "notes": "All-over gold swirl pattern on coloured cloth, title on a black label panel.",
+   "source": "https://www.foliosociety.com/usa/the-tolkien-collection"
+  },
+  {
+   "id": "folio-homer",
+   "image": "img/folio-homer.jpg",
+   "title": "The Iliad and The Odyssey",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Classic",
+   "notes": "Painted figures in green and yellow wrap the spine, the title hand-lettered in gold.",
+   "source": "https://www.foliosociety.com/usa/the-homeric-epics"
+  },
+  {
+   "id": "folio-binti",
+   "image": "img/folio-binti.jpg",
+   "title": "The Binti Trilogy",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Science fiction",
+   "notes": "Purple cloth, title in spaced-out sci-fi caps with a metallic sheen, author small at the top.",
+   "source": "https://www.foliosociety.com/usa/the-binti-trilogy"
+  },
+  {
+   "id": "folio-game-of-thrones",
+   "image": "img/folio-game-of-thrones.jpg",
+   "title": "A Song of Ice and Fire",
+   "artist": "Folio Society",
+   "year": "2020s",
+   "kind": "Romantasy and fantasy",
+   "notes": "Navy cloth with gold serif title between thin gold rules, the coloured cover art peeking past the spine.",
+   "source": "https://www.foliosociety.com/usa/the-game-of-thrones-collection"
+  },
+  {
+   "id": "penguin-clothbound",
+   "image": "img/penguin-clothbound.jpg",
+   "title": "Penguin Clothbound Classics",
+   "artist": "Penguin, design by Coralie Bickford-Smith",
+   "year": "2008 to now",
+   "kind": "Classic",
+   "notes": "One repeating foil pattern per book on bright cloth, small serif title. Shelved as a rainbow.",
+   "source": "https://shop.penguin.co.uk/collections/penguin-clothbound-classics"
+  },
+  {
+   "id": "faber-editions",
+   "image": "img/faber-editions.jpg",
+   "title": "Faber Editions",
+   "artist": "Faber, series design by Pete Adlington",
+   "year": "2023-2025",
+   "kind": "Literary fiction",
+   "notes": "Paperbacks with wild, different covers, tied together by a coloured band on the spine with FABER EDITIONS in black.",
+   "source": "https://www.itsnicethat.com/articles/pete-adlington-faber-editions-graphic-design-project-120126"
+  },
+  {
+   "id": "spinorama-scan",
+   "image": "img/spinorama-scan.jpg",
+   "title": "Spinorama exhibition spines",
+   "artist": "Curated by Aslak Gurholt and Fraser Muggeridge",
+   "year": "2024",
+   "kind": "Design and art books",
+   "notes": "Raw, type-only spines from small presses: huge sans titles, numbers, hand-marked ones, exposed stitching.",
+   "source": "https://eyemagazine.com/blog/post/they-showed-backbone"
+  },
+  {
+   "id": "illumicrate-crescent-city",
+   "image": "img/illumicrate-crescent-city.jpg",
+   "title": "House of Earth and Blood, Illumicrate edition",
+   "artist": "Illumicrate",
+   "year": "2020s",
+   "kind": "Romantasy and fantasy",
+   "notes": "The bookstagram special-edition look: foil frame, sprayed edges, a quote stamped on the spine.",
+   "source": "https://illumicrate.com/collections/past-exclusive-editions-illumicrate"
+  }
+ ]
+}
