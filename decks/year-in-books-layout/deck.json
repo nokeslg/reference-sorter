@@ -1,0 +1,395 @@
+{
+ "slug": "year-in-books-layout",
+ "title": "Year in Books poster layouts",
+ "question": "Would you want the rest of your Year in Books poster to feel like this?",
+ "tags": [
+  "layout",
+  "type",
+  "color",
+  "background",
+  "stats",
+  "mood"
+ ],
+ "cards": [
+  {
+   "id": "feltron-2010-report",
+   "image": "img/feltron-2010-report.jpg",
+   "title": "Feltron 2010 Annual Report",
+   "artist": "Nicholas Felton",
+   "year": "2011",
+   "kind": "Personal data poster",
+   "notes": "Pale blue sheet packed with huge red and blue numbers, each with a tiny label under it; dense but on a strict grid.",
+   "source": "https://underconsideration.com/fpo/archives/2012/04/feltron-2010-annual-report.php"
+  },
+  {
+   "id": "stoecklin-binaca-1943",
+   "image": "img/stoecklin-binaca-1943.jpg",
+   "title": "Binaca toothpaste",
+   "artist": "Niklaus Stoecklin",
+   "year": "1943",
+   "kind": "Object hero poster",
+   "notes": "One glass with a tube and brush painted almost life size on flat black; the brand name is on the product itself.",
+   "source": "https://www.galerie123.com/en/original-vintage-poster/37747/binaca-zahnpaste"
+  },
+  {
+   "id": "crouwel-visuele-communicatie-1969",
+   "image": "img/crouwel-visuele-communicatie-1969.jpg",
+   "title": "Visuele Communicatie Nederland",
+   "artist": "Wim Crouwel",
+   "year": "1969",
+   "kind": "Big type poster",
+   "notes": "Grey stripes over the whole sheet with orange and pink custom lettering set big top and bottom.",
+   "source": "https://www.cooperhewitt.org/2019/09/20/remembering-wim-crouwel-1928-2019/"
+  },
+  {
+   "id": "wpa-january-good-reading",
+   "image": "img/wpa-january-good-reading.jpg",
+   "title": "January: a year of good reading ahead",
+   "artist": "Illinois WPA Art Project",
+   "year": "1936-1941",
+   "kind": "Book and library",
+   "notes": "Screenprint of a stack of green books on a red sled, big stencil type for AHEAD in the corner.",
+   "source": "https://blogs.loc.gov/picturethis/2020/12/revisiting-rights-free-wpa-posters-perennial-favorites-on-enduring-themes/"
+  },
+  {
+   "id": "carnation-growth-chart",
+   "image": "img/carnation-growth-chart.jpg",
+   "title": "Carnation milk growth chart",
+   "artist": "Carnation",
+   "year": "1950s",
+   "kind": "Scale and measuring",
+   "notes": "Tall narrow sheet with a stork holding a tape measure down one side; the ruler is the layout.",
+   "source": "https://dpvintageposters.com/posters/carnation-milk-growth-chart_19605"
+  },
+  {
+   "id": "fragapane-vincent-to-theo",
+   "image": "img/fragapane-vincent-to-theo.jpg",
+   "title": "From Vincent to Theo",
+   "artist": "Federica Fragapane",
+   "year": "2015",
+   "kind": "Data-viz poster",
+   "notes": "Years along a horizon line, city bubbles above and dotted word columns hanging below, with a small key.",
+   "source": "https://informationisbeautifulawards.com/showcase/664-from-vincent-to-theo"
+  },
+  {
+   "id": "feltron-2014-report",
+   "image": "img/feltron-2014-report.jpg",
+   "title": "Feltron 2014 Annual Report",
+   "artist": "Nicholas Felton",
+   "year": "2015",
+   "kind": "Personal data poster",
+   "notes": "Big grey serif section titles, then rows of stat blocks: one large number, a small red heading and a mini chart each.",
+   "source": "https://flowingdata.com/2015/10/16/last-feltron-annual-report"
+  },
+  {
+   "id": "leupin-eptinger-1947",
+   "image": "img/leupin-eptinger-1947.jpg",
+   "title": "Trink lieber Eptinger",
+   "artist": "Herbert Leupin",
+   "year": "1947",
+   "kind": "Object hero poster",
+   "notes": "A bent road sign alone on a blue fade, with one line of type along the bottom.",
+   "source": "https://www.galerie123.com/en/objects/31873/eptingertrink-lieber-eptinger"
+  },
+  {
+   "id": "crouwel-vormgevers-1968",
+   "image": "img/crouwel-vormgevers-1968.jpg",
+   "title": "Vormgevers, Stedelijk Museum",
+   "artist": "Wim Crouwel",
+   "year": "1968",
+   "kind": "Big type poster",
+   "notes": "The visible grid is the whole design: black top half, white bottom half, the title drawn in grid squares.",
+   "source": "https://speckyboy.com/2014/08/01/icons-graphic-design-wim-crouwel/"
+  },
+  {
+   "id": "wpa-march-read",
+   "image": "img/wpa-march-read.jpg",
+   "title": "In March read the books you've always meant to read",
+   "artist": "Illinois WPA Art Project",
+   "year": "1941",
+   "kind": "Book and library",
+   "notes": "Flat blue and red books blowing around a figure, with a dark band at the bottom holding the type.",
+   "source": "https://www.themarginalian.org/2012/03/01/in-march-read-wpa/"
+  },
+  {
+   "id": "ford-history-of-measurement",
+   "image": "img/ford-history-of-measurement.jpg",
+   "title": "A History of Measurement",
+   "artist": "Ford Motor Company",
+   "year": "c. 1960",
+   "kind": "Scale and measuring",
+   "notes": "Rainbow letter blocks across a black header, then a grid of 15 small painted panels with captions.",
+   "source": "https://www.thehenryford.org/collections/explore/artifact/523965"
+  },
+  {
+   "id": "lupi-la-lettura",
+   "image": "img/lupi-la-lettura.jpg",
+   "title": "Visual Data for La Lettura",
+   "artist": "Giorgia Lupi / Accurat",
+   "year": "2011-2014",
+   "kind": "Data-viz poster",
+   "notes": "Cream newspaper spreads with fine-line charts, small serif titles and lots of tiny annotation.",
+   "source": "https://www.pentagram.com/work/la-lettura"
+  },
+  {
+   "id": "feltron-2012-report",
+   "image": "img/feltron-2012-report.jpg",
+   "title": "Feltron 2012 Annual Report",
+   "artist": "Nicholas Felton",
+   "year": "2013",
+   "kind": "Personal data poster",
+   "notes": "Whole spread in one flat coral with white and navy type; the colour does the work, the numbers sit in a tight grid.",
+   "source": "https://coolinfographics.com/blog/2013/8/2/the-2012-feltron-annual-report.html"
+  },
+  {
+   "id": "hofmann-giselle-1959",
+   "image": "img/hofmann-giselle-1959.jpg",
+   "title": "Giselle, Basler Freilichtspiele",
+   "artist": "Armin Hofmann",
+   "year": "1959",
+   "kind": "Object hero poster",
+   "notes": "Blurred dancer photo on dark brown, the title set huge and vertical up the left edge, details in a small block top left.",
+   "source": "https://www.cooperhewitt.org/2018/08/05/aharmonyofcontrasts/"
+  },
+  {
+   "id": "crouwel-calendar-1964",
+   "image": "img/crouwel-calendar-1964.jpg",
+   "title": "Calendar",
+   "artist": "Wim Crouwel",
+   "year": "1964",
+   "kind": "Big type poster",
+   "notes": "Huge cropped black letters across the top, the dates in clean columns at the bottom, lots of white between.",
+   "source": "https://speckyboy.com/2014/08/01/icons-graphic-design-wim-crouwel/"
+  },
+  {
+   "id": "wpa-books-are-weapons",
+   "image": "img/wpa-books-are-weapons.jpg",
+   "title": "Books Are Weapons",
+   "artist": "NYC WPA War Services",
+   "year": "early 1940s",
+   "kind": "Book and library",
+   "notes": "Cream sheet, script and block caps in two blues, one dark shape in the middle carrying the book list.",
+   "source": "https://bookriot.com/9-striking-library-posters-great-depression/"
+  },
+  {
+   "id": "thomson-comparative-mountains-1817",
+   "image": "img/thomson-comparative-mountains-1817.jpg",
+   "title": "Comparative heights of the world's mountains",
+   "artist": "John Thomson",
+   "year": "1817",
+   "kind": "Scale and measuring",
+   "notes": "Engraved mountains lined up for comparison inside a ruled frame, height scales and keys down both sides.",
+   "source": "https://historicpictoric.com/products/historic-map-thomson-comparative-heights-worlds-great"
+  },
+  {
+   "id": "lupi-dear-data",
+   "image": "img/lupi-dear-data.jpg",
+   "title": "Dear Data",
+   "artist": "Giorgia Lupi and Stefanie Posavec",
+   "year": "2016",
+   "kind": "Data-viz poster",
+   "notes": "Hand-drawn data postcards on graph paper with a handwritten title; personal, sketchy and soft.",
+   "source": "https://www.pentagram.com/work/dear-data/story"
+  },
+  {
+   "id": "sprint-finish-race-print",
+   "image": "img/sprint-finish-race-print.jpg",
+   "title": "Personalised marathon print",
+   "artist": "Sprint Finish Studio",
+   "year": "recent",
+   "kind": "Personal data poster",
+   "notes": "Black and white race photo with the route drawn over it in yellow and the stats set in small mono type.",
+   "source": "https://contactpacemagazine.substack.com/p/turning-miles-into-memory-inside"
+  },
+  {
+   "id": "scher-him-public-theater",
+   "image": "img/scher-him-public-theater.jpg",
+   "title": "Him, The Public Theater",
+   "artist": "Paula Scher",
+   "year": "1994",
+   "kind": "Object hero poster",
+   "notes": "One cut-out of a pompadour on flat lime green, a small hot pink title and the theatre logo stacked up the right edge.",
+   "source": "https://shop.cooperhewitt.org/products/him-poster"
+  },
+  {
+   "id": "jetset-naim-posters-2012",
+   "image": "img/jetset-naim-posters-2012.jpg",
+   "title": "Zoo, or the Letter Z / Playboy Architecture",
+   "artist": "Experimental Jetset",
+   "year": "2012",
+   "kind": "Big type poster",
+   "notes": "White screenprints with big tight black sans type and one accent colour, info stacked in blocks.",
+   "source": "https://www.designboom.com/design/experimental-jetset-interview/"
+  },
+  {
+   "id": "penguin-tri-band-covers",
+   "image": "img/penguin-tri-band-covers.jpg",
+   "title": "Early Penguin covers",
+   "artist": "Penguin Books (Edward Young)",
+   "year": "1935-1940s",
+   "kind": "Book and library",
+   "notes": "Three horizontal bands, colour coded by genre, with the title centred in the cream middle band.",
+   "source": "https://99percentinvisible.org/article/classic-penguins-how-minimalist-book-covers-sold-paperbacks-to-the-masses/"
+  },
+  {
+   "id": "cwandt-body-unit-index",
+   "image": "img/cwandt-body-unit-index.jpg",
+   "title": "Personal Body Unit Index",
+   "artist": "CW&T (Keegan Mills Cooke)",
+   "year": "2016",
+   "kind": "Scale and measuring",
+   "notes": "Screenprint on dark grey: white line drawings of hands and bodies with orange leader lines to blank measuring bars.",
+   "source": "https://cwandt.com/products/personal-body-unit-index"
+  },
+  {
+   "id": "popchart-challenging-novels",
+   "image": "img/popchart-challenging-novels.jpg",
+   "title": "100 Challenging Novels scratch-off chart",
+   "artist": "Pop Chart",
+   "year": "2022",
+   "kind": "Data-viz poster",
+   "notes": "Ten shelves of tiny illustrated covers filling the sheet, with an outlined display title in a band at the bottom.",
+   "source": "https://popchart.co/products/100-challenging-novels-scratch-off-chart"
+  },
+  {
+   "id": "etsy-strava-route-poster",
+   "image": "img/etsy-strava-route-poster.jpg",
+   "title": "Personalised cycling route poster",
+   "artist": "OutdoorArtPrintCo (Etsy)",
+   "year": "recent",
+   "kind": "Personal data poster",
+   "notes": "Typical custom route print: grey terrain map, one orange line, a plain title and one line of stats in a white band.",
+   "source": "https://www.etsy.com/listing/1259302151"
+  },
+  {
+   "id": "pintori-olivetti-lettera22-1958",
+   "image": "img/pintori-olivetti-lettera22-1958.jpg",
+   "title": "Olivetti Lettera 22",
+   "artist": "Giovanni Pintori",
+   "year": "1958",
+   "kind": "Object hero poster",
+   "notes": "A real photo of the typewriter at the top of a cream sheet, bold italic name under it, and a burst of coloured bars below.",
+   "source": "https://www.galerie123.com/en/original-vintage-poster/36857/olivetti-lettera-22"
+  },
+  {
+   "id": "vignelli-knoll-1967",
+   "image": "img/vignelli-knoll-1967.jpg",
+   "title": "Knoll International",
+   "artist": "Massimo Vignelli",
+   "year": "1967",
+   "kind": "Big type poster",
+   "notes": "The letters of knoll blown up past the edges in overlapping see-through colours, small text set on the diagonal.",
+   "source": "https://www.cooperhewitt.org/?p=29723"
+  },
+  {
+   "id": "ideal-bookshelf-classic-novels",
+   "image": "img/ideal-bookshelf-classic-novels.jpg",
+   "title": "Ideal Bookshelf: Classic Novels",
+   "artist": "Jane Mount",
+   "year": "recent",
+   "kind": "Book and library",
+   "notes": "Hand-painted row of real spines with a small stack on top, floating on plain white with no other type.",
+   "source": "https://buyolympia.com/Item/ideal-bookshelf-969-classic-novels-print"
+  },
+  {
+   "id": "etsy-world-literature-challenge",
+   "image": "img/etsy-world-literature-challenge.jpg",
+   "title": "100 World Literature reading challenge poster",
+   "artist": "HundredfoldPrints (Etsy)",
+   "year": "2026",
+   "kind": "Personal data poster",
+   "notes": "Navy poster with an illustrated skyline header, a rounded-sans title and a 10 by 10 grid of book boxes to colour in.",
+   "source": "https://www.etsy.com/listing/4626760546"
+  },
+  {
+   "id": "pentagram-nhm-posters-2023",
+   "image": "img/pentagram-nhm-posters-2023.jpg",
+   "title": "Natural History Museum posters",
+   "artist": "Pentagram (Marina Willer)",
+   "year": "2023",
+   "kind": "Object hero poster",
+   "notes": "Each poster is one specimen on black with one word set tall up the side and a coloured mark in the corner.",
+   "source": "https://www.itsnicethat.com/news/pentagram-nomad-natural-history-museum-graphic-design-190723"
+  },
+  {
+   "id": "muller-brockmann-musica-viva-1958",
+   "image": "img/muller-brockmann-musica-viva-1958.jpg",
+   "title": "Musica Viva, Tonhalle Zürich",
+   "artist": "Josef Müller-Brockmann",
+   "year": "1958",
+   "kind": "Big type poster",
+   "notes": "Overlapping tilted rectangles on bright blue, the type set on the same angle in one compact block.",
+   "source": "https://socks-studio.com/2016/11/30/joseph-muller-brockmann-musica-viva-posters-for-the-zurich-tonhalle/"
+  },
+  {
+   "id": "goodreads-year-in-books-2025",
+   "image": "img/goodreads-year-in-books-2025.jpg",
+   "title": "Year in Books 2025 banner",
+   "artist": "Goodreads",
+   "year": "2025",
+   "kind": "Personal data poster",
+   "notes": "Soft peach ground, italic serif lead-in over the title, doodled flowers, stars and a calendar.",
+   "source": "https://www.goodreads.com/blog/show/3064"
+  },
+  {
+   "id": "stoecklin-stadtbau-1928",
+   "image": "img/stoecklin-stadtbau-1928.jpg",
+   "title": "Schweizerische Städtebau-Ausstellung",
+   "artist": "Niklaus Stoecklin",
+   "year": "1928",
+   "kind": "Object hero poster",
+   "notes": "Two blocky buildings joined into a big Z, with the title running along the blue edges of the shape.",
+   "source": "https://www.cooperhewitt.org/2013/10/20/a-rare-modernist-poster/"
+  },
+  {
+   "id": "martens-unbound-2025",
+   "image": "img/martens-unbound-2025.jpg",
+   "title": "Karel Martens: Unbound",
+   "artist": "Karel Martens",
+   "year": "2025",
+   "kind": "Big type poster",
+   "notes": "Plain lowercase title top left over rows of tall magenta bars like a bar chart, museum name running up the side.",
+   "source": "https://www.chairish.com/product/35525020/karel-martens-unbound-2025exhibition-poster-dutch-design-printed-in-netherlands"
+  },
+  {
+   "id": "yearbib-sport-card",
+   "image": "img/yearbib-sport-card.jpg",
+   "title": "Yearbib year-in-sport card",
+   "artist": "Yearbib",
+   "year": "2026",
+   "kind": "Personal data poster",
+   "notes": "Dark card with a small label above a two-line headline, and the year's distance as a big number on a pinned race bib.",
+   "source": "https://the5krunner.com/2026/11/30/yearbib-strava-year-in-sport-alternative/"
+  },
+  {
+   "id": "kuriosis-kazumasa-exhibition",
+   "image": "img/kuriosis-kazumasa-exhibition.jpg",
+   "title": "Kazumasa Ogawa exhibition print",
+   "artist": "Kuriosis",
+   "year": "recent",
+   "kind": "Object hero poster",
+   "notes": "The trendy shop 'exhibition poster': old photo in a box on beige, thin bars, spaced caps and a made-up venue line.",
+   "source": "https://kuriosis.com/collections/exhibition-posters"
+  },
+  {
+   "id": "martens-monoprint-2015",
+   "image": "img/martens-monoprint-2015.jpg",
+   "title": "Monoprint on an index card",
+   "artist": "Karel Martens",
+   "year": "2015",
+   "kind": "Big type poster",
+   "notes": "Bright overprinted circles stamped onto an old printed form, so the form's numbers show through.",
+   "source": "https://eyemagazine.com/review/article/shape-and-colour"
+  },
+  {
+   "id": "spotify-wrapped-2025",
+   "image": "img/spotify-wrapped-2025.jpg",
+   "title": "Wrapped for Artists 2025 banner",
+   "artist": "Spotify",
+   "year": "2025",
+   "kind": "Personal data poster",
+   "notes": "Speckled off-white ground, a red outlined 2025 stacked behind black and white type, a checker pattern and a scribble.",
+   "source": "https://artists.spotify.com/blog/2025-wrapped-is-here"
+  }
+ ]
+}
